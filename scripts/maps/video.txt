@@ -1,0 +1,127 @@
+vf890-0 Vòng đời một video|Chọn ý tưởng|Quay tư liệu|Dựng|Đăng|Đọc số và sửa
+vf890-1 Phân bổ thời gian|20% lý thuyết;60% dựng;20% xem lại
+vf890-2 Chia lịch theo ca|Trước ca · Viết ý|Giờ nghỉ · Quay khi đã dừng xe|Sau ca · Dựng và kiểm tra
+vf890-3 Học dựng trong tám tuần|1–2 · Cắt và quay|3–4 · Chữ và âm thanh|5–6 · Câu chuyện và hình ảnh|7–8 · Sản xuất và đọc số
+vf890-4 Lộ trình theo giai đoạn|Nền móng|Hoàn thiện hình và tiếng|Kể chuyện|Sản xuất và cải tiến
+vf890-5 Một tuần học|Hiểu kỹ thuật|Làm theo|Áp dụng trong ca|Xem lại và tự chấm
+vf890-6 Sản xuất một video|Viết câu mở và danh sách cảnh|Dừng xe an toàn rồi quay|Dựng thô|Thêm chữ và âm thanh|Xuất, đăng, đo
+v1-0 Trước khi quay|Lau ống kính|Kiểm tra ánh sáng và khung|Giữ máy ổn định|Quay thử và xem lại
+v1-1 Phản hồi sau đăng|Đăng video|Nhóm người xem ban đầu|Quan sát giây đầu và tỷ lệ xem|Rút ý tưởng cho lần thử tiếp
+v1-2 Các lớp trên timeline|Chữ và phụ đề;Cảnh phụ|Hình chính|Lời và nhạc
+v1-3 Bốn cự ly|Toàn · Ở đâu?|Trung · Ai?|Cận · Vật gì?|Đặc tả · Chi tiết nào?
+v1-4 Bài dựng đầu tiên|Cài đặt dự án|Nhập clip và cắt|Chỉnh khung dọc|Kiểm tra và xuất
+v1-5 Không gian làm việc|Khung xem trước|Điều khiển phát|Dải thời gian|Thanh công cụ
+v1-6 Thanh công cụ thay đổi|Chạm khoảng trống · Công cụ chung;Chọn clip · Công cụ của clip
+v1-7 Bỏ một đoạn giữa|Tách ở điểm đầu|Tách ở điểm cuối|Chọn đoạn giữa|Xóa và kiểm tra điểm nối
+v1-8 Cắt một clip món ăn|Đoạn đầu;Đoạn bỏ;Đoạn sau|Ghép hai phần muốn giữ
+v1-9 Cắt theo nhịp|Nghe phách|Đánh dấu nhịp|Đặt điểm cắt|Nghe và xem lại
+v1-10 Từ ngang sang dọc|Nền mờ · Giữ toàn hình;Phóng to · Lấp khung|Kiểm tra chủ thể
+v1-11 Hai lớp bảo vệ|Đăng nhập|Yêu cầu xác nhận|Xác minh đúng thiết bị
+v1-12 Kho tư liệu của ca|Ngày quay|Giao món;Chở khách;Giao kiện|Bản kênh;Bản quảng cáo app
+v1-13 Kế hoạch quay|Danh sách cảnh|Lấy đủ góc rộng và chi tiết|Kiểm tra quyền riêng tư|Dựng clip đầu
+v2-0 Lưới một phần ba|Chia khung 9:16|Chọn điểm giao của đường lưới|Đặt chủ thể và giữ khoảng nhìn
+v2-1 Nói gì, cho xem đó|Câu kể về quán|Trong hẻm · Cảnh đường vào;Không biển · Cửa quán;Nhiều đơn · Cảnh chuẩn bị|Cắt theo từng ý
+v2-2 Quy trình tuần 2|Quay lời chính|Cắt nhảy|Thêm cảnh phụ|Soát âm thanh và điểm nối
+v2-3 Rút gọn lời kể|Lời thô 60 giây|Bỏ lặp và khoảng trống|Nghe liền mạch|Phủ điểm cắt
+v2-4 Cắt theo sóng âm|Cụm tiếng nói|Khoảng lặng|Cụm tiếp theo|Nghe để tránh cắt mất âm
+v2-5 Phủ B-roll|Dải chính · Giữ giọng kể;Lớp phủ · Cảnh minh họa|Khớp lời với hình
+v2-6 Lời kể và cảnh quán|0–3s · Hook|3–7s · Đầu hẻm và bảng giá|7–12s · Người kể và nồi nước|12–19s · Chờ món và đồng hồ|19–23s · Kết
+v2-7 Lời kể và hộp cơm|0–2s · Mở|2–6s · Bảng hiệu, hộp cơm|6–9s · Đặc tả gà|9–11s · Canh|11–16s · Kết
+v2-8 Không khí ca tối|0–3s · Mở|3–7s · Túi và đèn quán|7–11s · Túi trên xe và phố|11–15s · Kết
+v2-9 Mẹo chọn giờ|0–3s · Mở|3–6s · Đồng hồ|6–9s · Quán vắng|9–11s · Túi đơn|11–15s · Kết
+v3-0 Lớp chữ trên bản dựng|Cắt và quay|Phủ cảnh|Thêm phụ đề và chữ nhấn|Đọc thử trên máy
+v3-1 Xem khi tắt tiếng|Thấy khung đầu|Đọc chữ mở|Hiểu nội dung qua phụ đề|Xem tiếp hoặc lướt
+v3-2 Chia chữ dễ đọc|Câu quá dài · Khó nhìn;Cụm ý ngắn · Khớp nhịp nói
+v3-3 Khung dọc an toàn|Trên · Thanh giao diện|Giữa · Mặt, món và chữ chính;Phải · Nút tương tác|Dưới · Chừa chú thích
+v3-4 Phân cấp chữ|Hình tô bún|Chữ điểm nhấn;Phụ đề theo lời|Tránh lặp chữ và che món
+v3-5 Hoàn thiện chữ|Rà lời thoại|Tạo và sửa phụ đề|Chọn chữ mở|Thử xem trên điện thoại
+v3-6 Hai lượt xem|Bật tiếng · So lời và chữ|Tắt tiếng · Kiểm tra tốc độ đọc|Sửa đoạn khó theo
+v3-7 Phối hợp lời và giá|Lời kể về tô bún|Hiện giá đúng nhịp|Để người xem kịp đọc
+v3-8 Ba giây đầu|0s · Hiện câu mở|Nhấn giá|3s · Sang nội dung chính
+v3-9 Ba quán trong 26 giây|0–3s · Mở|3–9s · Hạng ba|9–15s · Hạng hai|15–23s · Hạng nhất|23–26s · Kết
+v3-10 Đơn cuối năm|0–3s · Túi và đèn|3–9s · Kể tình huống|Kết bằng điều đáng nhớ
+v4-0 Thứ tự ưu tiên âm thanh|Giọng nói · Rõ nhất|Tiếng hiện trường;Hiệu ứng điểm nhấn|Nhạc nền · Không lấn lời
+v4-1 Chọn nhạc theo mục đích|Video cá nhân;Video thương mại của app|Kiểm tra quyền cho từng nơi đăng|Chưa rõ quyền · Thay nhạc
+v4-2 Từ hình sang âm|Khóa bản cắt|Làm rõ giọng|Thêm nhạc và hiệu ứng|Nghe bằng loa điện thoại
+v4-3 Màn hình âm thanh|Xem trước|Mốc thời gian|Dải âm và sóng âm|Chọn âm lượng
+v4-4 Hiệu ứng chuyển động|Bắt đầu tiếng|Đỉnh âm trùng chuyển động|Tiếng nhỏ dần
+v4-5 Điểm nhấn giá|Dừng hình 1,5–2s;Chữ 45.000 đ;Tiếng ting|Giữ lời chính dễ nghe
+v4-6 Lịch hiệu ứng|0s · Pop|4s · Whoosh|9s · Ting|13s · Tiếng xèo|20s · Boom|27s · Kết
+v4-7 Xếp hạng bằng âm thanh|0s · Mở|3–6s · Quán ba|10–13s · Quán hai|17s · Tăng hồi hộp|18s · Số một
+v4-8 Cắt hình và tiếng lệch nhau|J-cut · Nghe cảnh sau trước khi thấy;L-cut · Tiếng cảnh trước còn lại khi hình đã đổi
+v4-9 Nhạc dưới giọng kể|Chưa nói · Nhạc rõ|Có lời · Hạ nền|Hết câu · Nâng nhẹ
+v4-10 Các dải đồng thời|Chữ và phụ đề;Lớp phủ|Hình chính|Lời;Nhạc;Hiệu ứng
+v4-11 Dựng âm cho món ăn|Mở bằng cận món|Đặt giọng kể|Giữ tiếng thật|Kết gọn
+v5-0 Mất người xem ở đâu?|Khung đầu|Lời hứa|Diễn biến|Kết quả|Lý do quay lại
+v5-1 Kết cấu chuyện ngắn|Mở · Hứa một điều|Thân · Dẫn và chứng minh|Kết · Trả lời lời hứa
+v5-2 Ba lớp trong ba giây|Hình gây chú ý;Chữ nêu ý;Âm thanh đúng nhịp
+v5-3 Nhiều cách kể cùng một món|Suất cơm 45k|Gợi tò mò;Nêu con số;Đặt câu hỏi|Chọn một lời hứa rõ
+v5-4 Nhịp 20 giây|Mở nhanh|Giữ đủ lâu để hiểu|Đổi cảnh ở ý mới|Hạ nhịp và kết
+v5-5 Vòng mở 30 giây|Gợi câu hỏi|Đưa manh mối|Tạo chờ đợi|Trả lời
+v5-6 Vòng lặp bằng lời|Câu mở|Câu chuyện|Kết nối lại câu đầu
+v5-7 Ghép ý với cảnh|Con số · Giá;Cảm giác · Cận món;Bối cảnh · Toàn cảnh
+v5-8 Một lần quay, ba bản thử|Cùng tư liệu thân bài|Mở bằng câu hỏi;Mở bằng số;Mở bằng tình huống|So giữ chân
+v5-9 Tổ chức sản xuất|Kịch bản|Danh sách cảnh|Quay|Cắt theo ý|Soát và đăng
+v5-10 Điều chỉnh nhịp|Nói tự nhiên|Bỏ phần lặp|Ghép cảnh chuyển|Nghe lại nhịp câu
+v5-11 Đọc số TikTok|Mở video|Phần phân tích|Giữ chân và thời gian xem|Tìm giây tụt
+v5-12 Đồ thị giữ chân|Trục ngang · Thời gian;Trục đứng · Người còn xem|Ghi mốc tụt|Mở đúng cảnh trong bản dựng
+v5-13 Bài mẫu suất cơm|Hứa trả lời 45k được gì|Mở câu hỏi về điểm trừ|Cho xem món|Đánh giá và kết
+v5-14 Bài mẫu xếp hạng|Hứa ba quán|Gợi điều đặc biệt ở số một|Đếm ngược|Trả lời và mời lưu
+v6-0 Hai điểm mốc|Mốc đầu · Trạng thái A|Nội suy theo thời gian|Mốc sau · Trạng thái B
+v6-1 Chuyển động mềm|Bắt đầu chậm|Nhanh dần ở giữa|Chậm khi tới đích
+v6-2 Xử lý màu|Sửa từng cảnh|Khớp màu giữa cảnh|Tạo phong cách chung|Kiểm tra da và món
+v6-3 Mặt nạ chữ nhật|Lớp phủ · Vùng được chọn;Lớp dưới · Nền còn lại|Chỉnh viền và vị trí
+v6-4 Trình tự hoàn thiện|Cắt và phủ cảnh|Hoàn thiện hình|Chữ và âm|Xem trước khi xuất
+v6-5 Lộ trình hình ảnh|Keyframe|Màu|Mặt nạ và che thông tin|Tốc độ và kiểm tra
+v6-6 Màn hình đặt mốc|Chọn lớp|Đặt đầu phát|Thêm mốc|Di chuyển và đổi thuộc tính
+v6-7 Bốn bài điểm mốc|Zoom vào món;Trượt ảnh menu|Chữ giá đi vào;Nhãn bám theo vật
+v6-8 So hai phiên bản|Cùng một cảnh|Trước chỉnh;Sau chỉnh|Kiểm tra màu nhất quán
+v6-9 Dựng lớp so sánh|Sao chép cảnh|Căn hai bản trùng thời gian|Đặt mặt nạ trên lớp phủ
+v6-10 Quét trước và sau|0s · Trước|0,8s · Nửa khung|1,6s · Sau
+v6-11 Ghép hai món|Nửa trên · Món A;Nửa dưới · Món B|Khớp ranh giới
+v6-12 Có chi tiết cần che?|Cắt bỏ nếu không cần;Che kín nếu buộc phải giữ|Kiểm tra từng khung trước khi xuất
+v6-13 Che thông tin trên lớp phủ|Tạo bản sao mờ|Giới hạn vùng che|Căn trùng hình chính
+v6-14 Mặt nạ bám vật|Đặt mốc đầu|Dịch vùng che theo vật|Thêm mốc khi đổi hướng|Kiểm tra không lộ
+v6-15 Đọc đường tốc độ|Đoạn nhanh|Hạ tốc ở điểm nhấn|Tăng trở lại
+v6-16 Biến tốc|4× · Nhanh|1× · Chậm tương đối|4× · Nhanh
+v7-0 Từ một clip sang sản xuất đều|Chốt quy trình|Tạo mẫu|Quay gộp|Dựng theo lô|Đọc số
+v7-1 Một bản gốc nhiều nơi đăng|Xuất MP4 sạch|TikTok · Phiên bản kênh;Reels · Phiên bản kênh;App X · Bản thương mại đã kiểm tra quyền
+v7-2 Chú thích bốn phần|Câu mở|Nội dung có ích|Lời mời hành động|Thông tin bổ sung
+v7-3 Bảo vệ bản mẫu|Giữ nguyên bản gốc|Nhân bản dự án|Thay hình, lời và chữ|Xuất bản mới
+v7-4 Buổi quay 20 phút|Xin phép|Quay bối cảnh|Cận món và thao tác|Kiểm tra kho cảnh
+v7-5 Kho tệp|Ngày và bối cảnh|Thô;Dự án;Bản xuất|Tách kênh cá nhân và quảng cáo
+v7-6 Công việc tuần 7|Xuất bản gốc|Tách bản nền tảng|Đăng theo lịch|Lưu mẫu và theo dõi
+v8-0 Vòng đời một video|Đăng|Quan sát lượt xem|Đọc mốc giữ chân|Thử lại một thay đổi
+v8-1 Vách đá đầu|Giây 0–3 · Tụt mạnh|Kiểm tra hình và chữ mở|Đưa điểm hấp dẫn lên đầu
+v8-2 Dốc đều|Mất người xem dần|Rà nhịp và phần lặp|Cắt một đoạn thừa rồi so lại
+v8-3 Hố giữa video|Tụt ở đoạn giữa|Tìm cảnh gây ngắt mạch|Sửa điểm nối
+v8-4 Đi ngang hoặc nhô lên|Xác định đoạn được xem kỹ|Kiểm tra cảnh và lời|Thử lại yếu tố có ích
+v8-5 Rơi trước kết|Tụt gần cuối|Rà phần kết dài|Trả lời sớm và rút CTA
+v8-6 Đuôi giữ cao|Khán giả còn xem tới cuối|Kiểm tra phần thưởng cuối|Thử lại cấu trúc
+v8-7 Cây chẩn đoán|Rơi đầu · Xem hook;Rơi giữa · Xem nhịp;Rơi cuối · Xem kết|Thử một sửa đổi
+v8-8 Vòng cải tiến|Ghi mốc cũ|Sửa một biến|Đăng và đo cùng kỳ|So và quyết định
+v8-9 Phân công với AI|Công cụ · Gợi ý và bản nháp;Người dựng · Xác thực và quyết định|Rà riêng tư và quyền trước đăng
+v8-10 Công việc tuần cuối|Đăng|Ghi số|Tìm điểm rơi|Dựng lại|Đóng gói dự án
+v8-11 Tìm phân tích TikTok|Hồ sơ|Công cụ nhà sáng tạo|Chọn video|Đọc chỉ số
+v8-12 Tìm phân tích Facebook|Chọn đúng danh tính|Mở bảng chuyên nghiệp|Chọn Reels|Đọc số theo kỳ
+v8-13 Chẩn đoán video cá chép|Rơi ở giây 1–2|Mở bằng cảnh tối|Đưa cảnh cận và chữ lên đầu|Kiểm tra lại
+v8-14 Khung video 35 giây|Mở tình huống|Dẫn bằng hành động|Điểm nhấn|Kết và lời mời
+v8-15 Kế hoạch sau Tết|Tuần 1 · Tận dụng kho cảnh|Tuần 2–4 · Duy trì sản xuất|So hook và điều chỉnh
+v8-16 Hai đầu ra chính|Tư liệu đã duyệt|Kênh cá nhân · Câu chuyện;App X · Hướng dẫn đặt món|Đọc riêng kết quả từng bản
+v8-20 Bước tiếp theo|Kỹ thuật và kho mẫu|30 ngày sản xuất|Đối chiếu kênh và ứng dụng
+v9dbd-0 Bản đồ CapCut|Dự án và timeline|Hình, lớp phủ và màu|Chữ và âm thanh|Kiểm tra và xuất
+v56ba-0 Từ công cụ đến công thức|Chọn kết quả|Ghép tính năng|Dựng mẫu|Kiểm tra
+v56ba-1 Cắt theo phách|Nghe nhịp|Đặt mốc|Đổi cảnh theo phách
+v56ba-2 Rút khoảng lặng|Nhìn sóng âm|Nghe chỗ ngắt|Tách và bỏ dư
+v56ba-3 B-roll|Hình phụ · Món và quán;Dải chính · Người kể|Khớp với lời
+v56ba-4 Dừng hình|Chọn khoảnh khắc|Đóng băng|Thêm chữ và hiệu ứng
+v56ba-5 Hạ nhạc dưới lời|80% · Ví dụ mở|15% · Khi nói|Nâng lại sau lời
+v56ba-6 Hai kiểu nối|J-cut · Tiếng đi trước;L-cut · Tiếng ở lại
+v56ba-7 Zoom cắt|100% · Cảnh gốc|115% · Nhấn câu|Quay về khung cũ
+v56ba-8 Điều chỉnh tốc độ|Nhanh|Chậm ở điểm nhấn|Nhanh
+v56ba-9 Quét mặt nạ|0s · Trước|0,8s · Chuyển|1,6s · Sau
+v56ba-10 Che một vùng|Bản sao mờ|Mặt nạ|Căn và kiểm tra
+v56ba-11 Mẫu tái sử dụng|Bản gốc|Nhân bản|Thay clip|Xuất riêng
+v56ba-12 Quay theo lô|Chuẩn bị danh sách|Quay đủ góc|Phân loại|Dựng nhiều phiên bản
+v1fea-0 Chuyển thiết bị|Quay trên điện thoại|Sao chép và kiểm tra tệp|Dựng trên máy tính|Xuất dọc
+v1fea-1 Năm vùng thao tác|Kho tư liệu;Xem trước;Thuộc tính|Thanh công cụ|Dòng thời gian

@@ -1,0 +1,3 @@
+a5-32 Mẫu phễu chiến dịch|TOF · Mẫu thu hút|MOF · Nhóm quan tâm|BOF · Lý do đặt|Chốt đơn|Đối soát và giữ chân
+a-owner Hai mục tiêu của người vừa chạy xe vừa làm chủ app|Đời shipper · Giao món, chở khách, giao hàng theo yêu cầu;App X · Đặt món và gửi hàng|Kênh · Lượt theo dõi, người xem quay lại;Quảng cáo app · Khách mới có đơn món giao thành công
+v-owner Từ một ca làm đến hai video riêng|Kênh cá nhân · Kể chuyện ba loại chuyến;App X · Minh họa đặt món bằng dữ liệu mẫu|Kết kênh · Mời xem tập tiếp;Kết quảng cáo · Mời mở App X chọn món

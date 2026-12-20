@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ads",
+    "title": "Facebook Ads",
+    "source": "../học_chay_ads",
+    "description": "Phát triển kênh đời shipper và đo hiệu quả quảng cáo đặt món trên app của bạn."
+  },
+  {
+    "id": "video",
+    "title": "Dựng video với CapCut",
+    "source": "../học_edit_video",
+    "description": "Kể chuyện giao món, chở khách, giao hàng và dựng video quảng cáo app đặt món."
+  }
+]

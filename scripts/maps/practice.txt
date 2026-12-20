@@ -1,0 +1,18 @@
+a1-case Một cảnh mở túi giữ nhiệt, hai thông điệp|Kênh cá nhân · Vì sao tôi tách riêng ly đá?;App X · Đặt cơm trưa gần văn phòng|Theo dõi tập giao hàng ngày mai;Mở App X xem các quán gần bạn
+a2-case Đọc kết quả đúng nơi|Video · Người xem ở lại đến đâu?;App X · Khách nào đã nhận món?|Xem số liệu từng tập trên kênh;Đối chiếu đơn thử và trạng thái giao
+a3-case Ai nên thấy mẫu này?|Đón khách · Người muốn tìm hiểu nghề chạy xe;Đặt món · Người cần cơm trưa trong vùng giao|Tập sau kể cách chuẩn bị khi trời mưa;Kiểm tra khu vực quán và tài xế phục vụ
+a4-case Kịch bản quảng cáo cơm trưa 15 giây|0–3s · Mở hộp cơm tự mua|3–8s · Chọn quán trên App X|8–12s · Xem tổng tiền|12–15s · Mời mở app chọn món
+a5-case Tự kiểm tra trước khi chạy|Chạm vào quảng cáo bằng thiết bị thử|Có app · Mở đúng quán;Chưa có app · Kiểm tra hướng dẫn cài đặt|Chọn món, xem tổng phí và đặt đơn thử|Kiểm tra nguồn đơn, trạng thái giao rồi loại dữ liệu thử
+a6-case Đối soát cuối tuần · số mẫu|16 đơn ghi nhận từ quảng cáo|2 đơn hủy;1 đơn giao kiện;13 đơn món đã giao|Trong 13 đơn món, 3 đơn mua lại|10 khách mới · 300.000 đ ÷ 10 = 30.000 đ mỗi khách
+a7-case Trước khi mở rộng vùng giao|Đối chiếu chi phí, tình trạng giao và phần tiền còn lại|Đơn hay trễ · Rà ca trực và vùng giao;Còn năng lực · Thử thêm một vùng nhỏ nếu có lãi|So với cùng khung giờ và theo dõi cả đơn hủy
+a8-case Hai báo cáo cuối khóa|Kênh · Ba tập về ba loại chuyến;App X · Một chiến dịch cơm trưa|So người xem quay lại từng tuần;Tính chi phí mỗi khách mới nhận món|Chọn tập tiếp theo và quyết định ngân sách app riêng
+v1-case Bản cắt đầu tiên · Một ca ba việc|0–3s · Mở cốp xe đã đỗ|3–6s · Lấy mũ dự phòng|6–10s · Mở túi giữ nhiệt|10–13s · Đặt kiện mẫu|13–15s · Mai kể chuyến nào?
+v2-case Dựng lời kể và cảnh phủ|Thu giọng sau ca · Hôm nay tôi đổi việc ba lần|Chở khách · Cài quai mũ;Giao món · Đóng túi;Giao kiện · Cố định hộp|Cắt hình theo đúng từ khóa, nghe lại cả câu
+v3-case Tắt tiếng vẫn hiểu cách đặt món|Cảnh 1 · Chọn quán gần đây|Cảnh 2 · Thêm món vào giỏ|Cảnh 3 · Kiểm tra cả phí giao|Cảnh 4 · Mở App X chọn món
+v4-case Âm thanh trong cảnh giao hàng|Giọng · Kể chuyện kiện hàng dễ vỡ;Tiếng hiện trường · Xé băng keo|Hạ tiếng băng keo khi có lời|Nghe lại bằng loa điện thoại trước khi xuất
+v5-case Khi cơn mưa tới giữa ca|Mở · Tại sao tôi luôn mang hai túi khô?|Trở ngại · Trời mưa khi cần giao hộp giấy|Xử lý · Dựng lại cách bọc hộp mẫu|Kết · Tập sau chuẩn bị đón khách lúc mưa
+v6-case Soát video quảng cáo trước khi xuất|Quay màn hình thử không có thông tin thật|Phóng nhẹ vào tổng tiền|Xem chậm từng đoạn chuyển cảnh|Còn dữ liệu riêng · Cắt hoặc quay lại;Đã sạch · Xuất bản xem thử
+v7-case Tách đầu ra khi dựng hàng loạt|Chọn tư liệu đã kiểm tra|Kênh cá nhân · Ba tập theo loại chuyến;App X · Một bản quảng cáo đặt đồ ăn|Lưu bản sạch, ghi nguồn nhạc và kiểm tra lời mời cuối
+v8-case Chẩn đoán sau khi đăng|Tập giao kiện · Người xem rời ở giây 2;Video App X · Nhiều lượt mở nhưng ít đơn|Đưa cảnh bọc kiện lên trước lời chào;Thử lại luồng chọn quán và kiểm tra phí|Ghi thay đổi, ngày thử và kết quả riêng từng bản
+a4aad-case Kiểm tra trước khi đăng|Kênh · Dùng đạo cụ thay cảnh khách thật;App X · Kiểm tra phí và điều kiện ưu đãi|Xem lại từng khung hình, đọc phụ đề và nghe lời thoại|Còn thông tin riêng · Quay lại;Đã sạch · Kiểm tra lời mời cuối
+v2e48-case Ba thuật ngữ trong một video|Hook · Vì sao tôi mang hai chiếc mũ?|B-roll · Cận cảnh chuẩn bị mũ dự phòng lúc đỗ xe|CTA · Theo dõi tập chuyển từ đón khách sang giao món

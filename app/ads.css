@@ -1,0 +1,723 @@
+.study {
+  --stroke: 1px solid var(--line);
+  --mint: color-mix(in srgb, var(--soft) 55%, var(--paper));
+  --orange: #a45418;
+}
+.dark .study {
+  --orange: #ffbe84;
+}
+.study small {
+  line-height: 1.55;
+}
+.study :is(button, a) {
+  transition:
+    background 0.16s,
+    border-color 0.16s;
+}
+.study
+  :where(
+    .courseintro,
+    .labgrid a,
+    .weekblock,
+    .lessonlayout aside,
+    .interactive,
+    .practice,
+    .deck,
+    .quick,
+    .workbox,
+    .further
+  ) {
+  border: var(--stroke);
+  border-radius: 19px;
+  background: var(--paper);
+  padding: 24px;
+}
+.study .courseintro {
+  margin: 18px 0 22px;
+  background: linear-gradient(115deg, #103f37, #206c55);
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 30px 34px;
+}
+.study .courseintro :is(small, p) {
+  color: #d3ebe2;
+}
+.study .courseintro small:first-child,
+.study .weekblock > small,
+.study .mainlesson > small,
+.study .quick > small,
+.study aside > small {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.study .courseintro h1 {
+  margin: 6px 0;
+  font-size: 36px;
+}
+.study .courseintro .primary {
+  margin-top: 21px;
+  background: #fff;
+  color: #134739;
+  padding: 10px 18px;
+}
+.study .courseintro section {
+  background: #ffffff14;
+  border: 1px solid #ffffff26;
+  border-radius: 16px;
+  padding: 17px 22px;
+  min-width: 270px;
+  max-width: 335px;
+  font-size: 13px;
+}
+.study .courseintro strong {
+  display: block;
+  font-size: 28px;
+  margin-top: 8px;
+}
+.study .courseintro .meter {
+  background: #ffffff38;
+  margin: 6px 0 12px;
+}
+.study .courseintro .meter > div {
+  background: #f5d58b;
+}
+.study .modes,
+.study .lessonbar,
+.study .lessonbar a,
+.study .logrow,
+.study .estimate {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.study .modes {
+  border-bottom: var(--stroke);
+  gap: 18px;
+}
+.study .modes a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 6px;
+  border-bottom: 3px solid transparent;
+  font-weight: 500;
+  color: var(--muted);
+}
+.study .modes a[aria-current],
+.study .modes a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.study .road,
+.study .labgrid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 22px;
+}
+.study .labgrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.study .labgrid svg {
+  width: 30px;
+  height: 30px;
+  color: var(--accent);
+}
+.study .road button,
+.study .lessonlayout aside a,
+.study .quick button,
+.study .unit {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 12px;
+  background: var(--paper);
+  border: var(--stroke);
+  border-radius: 12px;
+}
+.study :is(.road button, .lessonlayout aside a, .quick button, .unit) > span,
+.study .pathway b {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  background: var(--soft);
+  color: var(--accent);
+  font-size: 12px;
+  flex: none;
+  border-radius: 50%;
+  font-weight: 600;
+}
+.study .weekblock h2 {
+  margin: 5px 0;
+}
+.study .weekblock p {
+  margin-bottom: 16px;
+}
+.study .unit {
+  border: none;
+  border-radius: 0;
+  border-top: var(--stroke);
+  padding: 13px 4px;
+  font-size: 15px;
+}
+.study .unit small {
+  font-weight: 400;
+  margin-top: 4px;
+}
+.study .weekblock .back {
+  margin-top: 16px;
+}
+.study .lessonbar {
+  justify-content: space-between;
+  margin-bottom: 25px;
+  color: var(--accent);
+  font-size: 13px;
+}
+.study .lessonlayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 252px;
+  gap: 26px;
+  align-items: start;
+}
+.study .lessonlayout aside {
+  padding: 13px;
+}
+.study .lessonlayout aside > small {
+  padding: 8px;
+}
+.study .lessonlayout aside a {
+  border-color: transparent;
+  margin: 3px 0;
+  padding: 10px 6px;
+  font-size: 12px;
+  gap: 9px;
+}
+.study .lessonlayout aside a > span {
+  width: 25px;
+  height: 25px;
+  font-size: 11px;
+}
+.study .mainlesson {
+  min-width: 0;
+}
+.study .mainlesson h1 {
+  margin: 8px 0 13px;
+  font-size: clamp(24px, 3vw, 32px);
+}
+.study .mainlesson > small,
+.study .weekblock > small,
+.study .quick > small {
+  color: var(--accent);
+}
+.study .lead {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+  color: var(--ink);
+}
+.study .mainlesson > :is(div, section) {
+  margin-bottom: 20px;
+}
+.study .interactive,
+.study .deck {
+  background: linear-gradient(160deg, var(--paper), var(--mint));
+}
+.study .interactive > p,
+.study .quick p {
+  margin-top: 20px;
+  padding: 15px 17px;
+  background: var(--soft);
+  border-radius: 12px;
+  color: var(--ink);
+  line-height: 1.75;
+}
+.study .interactive button:not(.primary),
+.study .pill {
+  background: var(--paper);
+  border: var(--stroke);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 44px;
+  padding: 11px 16px;
+}
+.study .pathway {
+  display: flex;
+  gap: 7px;
+  margin-top: 16px;
+}
+.study .pathway button {
+  flex: 1;
+  flex-direction: column;
+}
+.study .interactive .pathway button {
+  padding: 10px 5px;
+}
+.study .tree,
+.study .funnel,
+.study .signal,
+.study .signal > div,
+.study .signal section div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.study .tree,
+.study .funnel {
+  margin-top: 18px;
+}
+.study .funnel button {
+  justify-content: space-between;
+}
+.study .interactive .funnel button[class] {
+  background: color-mix(in srgb, var(--paint) 12%, var(--paper));
+  border-color: color-mix(in srgb, var(--paint) 28%, var(--paper));
+  border-radius: 12px;
+  color: var(--ink);
+  min-height: 55px;
+  font-size: 14px;
+}
+.study .interactive .funnel button[class] b {
+  margin-left: auto;
+}
+.study .interactive .funnel button[class]:hover {
+  border-color: var(--paint);
+}
+.study .interactive .funnel button[class][aria-pressed="true"] {
+  background: color-mix(in srgb, var(--paint) 92%, black);
+  color: white;
+  box-shadow: 0 4px 10px color-mix(in srgb, var(--paint) 22%, transparent);
+}
+@media (max-width: 600px) {
+  .study .interactive .funnel button[class] {
+    font-size: 12px;
+    gap: 5px;
+  }
+}
+.study .tree > button {
+  min-width: 50%;
+}
+.study .tree svg,
+.study .signal svg {
+  color: var(--accent);
+}
+.study .branches {
+  display: flex;
+  position: relative;
+  gap: 10px;
+  padding-top: 26px;
+  width: 100%;
+}
+.study .branches:before {
+  content: "";
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  top: 12px;
+  height: 14px;
+  border: 2px solid var(--accent);
+  border-radius: 8px 8px 0 0;
+  border-bottom: 0;
+}
+.study .branches:after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  background: var(--accent);
+  left: 50%;
+  height: 34px;
+  width: 2px;
+}
+.study .branches > div {
+  flex: 1;
+  min-width: 0;
+}
+.study .interactive .branches button {
+  width: 100%;
+  height: 100%;
+  padding: 9px 4px;
+}
+.study .signal > div,
+.study .signal section div {
+  padding: 13px;
+  background: var(--paper);
+  text-align: center;
+  border: var(--stroke);
+  border-radius: 12px;
+  flex: 1;
+  transition:
+    background 0.45s,
+    border-color 0.45s;
+}
+.study .signal section {
+  display: flex;
+  gap: 10px;
+  align-self: stretch;
+}
+.study .signal .lit {
+  background: var(--soft);
+  border-color: var(--accent);
+}
+.study .signal .primary svg {
+  color: inherit;
+}
+.study .signal > p {
+  margin-top: 5px;
+  width: 100%;
+}
+.study .deck > .row {
+  justify-content: space-between;
+}
+.study .face {
+  display: flex;
+  flex-direction: column;
+  margin: 16px 0;
+  min-height: 218px;
+  width: 100%;
+  background: #194d43;
+  color: #fff;
+  padding: 20px;
+  border-radius: 16px;
+}
+.study .face small {
+  color: #c2e4d9;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.study .face strong {
+  font-size: 26px;
+  animation: unfold 0.2s ease-out;
+}
+@keyframes unfold {
+  from {
+    transform: rotateX(60deg);
+  }
+  to {
+    transform: rotateX(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .study .face strong {
+    animation: none;
+  }
+  .study * {
+    transition: none !important;
+  }
+}
+.study .quick button {
+  width: 100%;
+  margin: 10px 0;
+  font-size: 14px;
+}
+.study .quick h3 {
+  margin: 7px 0 14px;
+  font-size: 17px;
+}
+.study .quick p,
+.study .warn {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.study .warn,
+.study .quick .warn {
+  color: var(--orange);
+  background: color-mix(in srgb, var(--orange) 9%, var(--paper));
+  border-radius: 10px;
+  padding: 12px;
+}
+.study .quick svg,
+.study .warn svg {
+  margin-top: 3px;
+}
+.study .workbox p {
+  margin-top: 10px;
+}
+.study .workbox textarea {
+  min-height: 112px;
+}
+.study .further a {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+  border-top: var(--stroke);
+  padding-top: 10px;
+  font-size: 13px;
+}
+.study .further a svg {
+  margin-left: auto;
+}
+.study .hint {
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.study .finish {
+  flex-wrap: wrap;
+}
+.study .finish button {
+  margin-left: auto;
+}
+.study button:disabled {
+  opacity: 0.58;
+  cursor: default;
+}
+.study button.primary:disabled {
+  background: var(--muted);
+  color: var(--paper);
+}
+.study .flag {
+  display: inline-flex;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.study fieldset {
+  min-width: 0;
+  border: none;
+  padding: 0 0 18px;
+  margin: 20px 0 0;
+  border-bottom: var(--stroke);
+}
+.study legend {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  padding: 0 0 8px;
+}
+.study .practice label {
+  margin: 12px 0 0;
+  min-width: 0;
+}
+.study .practice input:not([type="checkbox"]),
+.study select {
+  display: block;
+  background: var(--paper);
+  border: var(--stroke);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+  font-size: 15px;
+  border-radius: 9px;
+  padding: 10px;
+  width: 100%;
+  margin-top: 6px;
+  min-height: 45px;
+  min-width: 0;
+}
+.study .practice input[type="checkbox"] {
+  flex: none;
+}
+.study .practice button.primary,
+.study fieldset small {
+  margin-top: 15px;
+}
+.study .practice > .row {
+  flex-wrap: wrap;
+}
+.study .fields {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.study .pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.study .estimate,
+.study .metrics {
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 14px 16px;
+  justify-content: space-between;
+  margin: 15px 0 8px;
+  flex-wrap: wrap;
+}
+.study .estimate strong,
+.study .metrics strong {
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+.study .logrow {
+  justify-content: space-between;
+  border-top: var(--stroke);
+}
+.study .logrow button:first-child {
+  min-width: 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.study .practice [role="status"] {
+  margin-top: 10px;
+}
+.study .road button:hover,
+.study .labgrid a:hover,
+.study .interactive button:hover,
+.study .quick button:hover,
+.study .pill:hover {
+  border-color: var(--accent);
+}
+.study .road button[aria-pressed="true"],
+.study .interactive button[aria-pressed="true"],
+.study .quick button[aria-pressed="true"],
+.study .lessonlayout aside a[aria-current] {
+  background: var(--soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.study [aria-pressed="true"] > span,
+.study .lessonlayout aside a[aria-current] > span,
+.study .pathway [aria-pressed="true"] b {
+  background: var(--accent);
+  color: var(--paper);
+}
+@media (max-width: 1190px) {
+  .study .lessonlayout {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 15px;
+  }
+  .study .road {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 830px) {
+  .study .lessonlayout {
+    display: block;
+  }
+  .study .labgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .study .courseintro {
+    display: block;
+    padding: 22px;
+  }
+  .study .courseintro section {
+    margin-top: 18px;
+    max-width: none;
+    min-width: 0;
+  }
+  .study .courseintro strong {
+    font-size: 22px;
+  }
+  .study .lessonlayout aside {
+    margin-top: 24px;
+  }
+}
+@media (max-width: 600px) {
+  .study .lessonbar {
+    font-size: 12px;
+    gap: 7px;
+  }
+  .study .lessonbar a {
+    gap: 5px;
+  }
+  .study .modes {
+    gap: 5px;
+    justify-content: space-between;
+  }
+  .study .modes a {
+    font-size: 12px;
+    text-align: center;
+    flex-direction: column;
+    padding: 10px 2px;
+    gap: 4px;
+  }
+  .study .courseintro h1 {
+    font-size: 29px;
+  }
+  .study
+    :is(
+      .interactive,
+      .practice,
+      .quick,
+      .deck,
+      .workbox,
+      .further,
+      .weekblock
+    ) {
+    padding: 15px;
+    border-radius: 15px;
+  }
+  .study .fields,
+  .study .labgrid,
+  .study .pathway {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .study .interactive .pathway button {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 8px 10px;
+    text-align: left;
+  }
+  .study .signal section {
+    flex-direction: column;
+  }
+  .study .practice input:not([type="checkbox"]),
+  .study select {
+    font-size: 16px;
+  }
+  .study .road button {
+    padding: 10px 7px;
+    font-size: 12px;
+    gap: 7px;
+  }
+  .study .road button > span {
+    width: 24px;
+    height: 24px;
+    font-size: 10px;
+  }
+  .study .interactive .funnel button {
+    padding: 10px 7px;
+    font-size: 12px;
+  }
+  .study .interactive .branches {
+    gap: 4px;
+  }
+  .study .interactive .branches button {
+    font-size: 11px;
+    padding: 8px 2px;
+    overflow-wrap: anywhere;
+  }
+  .study .metrics > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+  }
+  .study .metrics strong {
+    font-size: 16px;
+  }
+  .study .lead {
+    font-size: 15px;
+  }
+  .study .unit {
+    font-size: 14px;
+  }
+  .study .finish button {
+    font-size: 13px;
+    padding: 12px;
+  }
+  .study .estimate {
+    padding: 12px;
+    font-size: 13px;
+  }
+}

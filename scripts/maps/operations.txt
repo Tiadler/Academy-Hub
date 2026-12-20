@@ -1,0 +1,97 @@
+a7-0 Tối ưu và mở rộng|Đọc kết quả|Kiểm tra chi phí mục tiêu|Chọn cách mở rộng|Đo lại
+a7-1 Hai thói quen|Thay nhiều thứ · Khó truy nguyên;Sửa từng biến · Có thể so sánh
+a7-2 Vòng tối ưu|Đo số|Chẩn đoán|Chọn thay đổi|Theo dõi và lặp lại
+a7-3 Dao động CPA|Đang học · Chi phí thay đổi|Tích lũy kết quả|Đánh giá theo cả giai đoạn
+a7-4 Vùng ra quyết định|Thấp hơn mục tiêu;Quanh mục tiêu;Vượt ngưỡng ví dụ|Kiểm tra lượng dữ liệu
+a7-5 Đủ chi để kết luận?|So tiền chi với CPA mục tiêu|Chưa đủ · Xem thêm;Đủ · So kết quả thực|Chọn hành động
+a7-6 Hai hướng mở rộng|Dọc · Điều chỉnh ngân sách;Ngang · Thử thêm mẫu hoặc nhóm|So hiệu quả tăng thêm
+a7-7 Kiểm tra độ mỏi|Mẫu đã đạt mục tiêu?|Còn dư địa · Cân nhắc tăng dọc;Có dấu hiệu mỏi · Phát triển biến thể
+a7-8 Lộ trình tăng ngân sách|Mức ban đầu|Tăng một bước|Chờ và đối soát|Giữ, tăng hoặc quay lại
+a7-9 Chuyển mẫu|Testing · Chọn mẫu|Kiểm tra quyền và mã bài|Scaling · Theo dõi kết quả mới
+a7-10 Mức kiểm soát giá thầu|Ưu tiên phân phối|Kiểm soát chi phí|Giới hạn chặt hơn có thể giảm phân phối
+a7-11 Đặt mốc tham chiếu|CPA trung bình bảy ngày|Đối chiếu giới hạn kinh doanh|Thử mức kiểm soát|Kiểm tra chi thực
+a7-12 Hai cách thiết lập|Thủ công · Chọn từng thành phần;Tự động · Giao thêm quyết định cho hệ thống|So cùng tiêu chí kinh doanh
+a7-13 Từ kênh sang quảng cáo app|Video của bạn|Rà quyền và danh tính|Phiên bản App X|Đối soát đơn đầu
+a7-14 Tiếp cận lại|TOF · Người lạ|MOF · Đã tương tác|BOF · Sắp đặt|Giữ chân khách cũ
+a7-15 Dấu hiệu mỏi|Tần suất tăng;Tỷ lệ nhấp giảm|Kiểm tra chi phí và bối cảnh|Thử nội dung mới
+a7-16 Làm mới mẫu V07|Giữ thông điệp chính|Hook khác;Hình khác;Góc kể khác|Thử riêng từng bản
+a7-17 Quy tắc tự động|Đối tượng áp dụng|Điều kiện và kỳ đo|Hành động|Thông báo và kiểm tra
+a7-18 Lịch năm|Mùa thấp điểm;Dịp cao điểm|Đối chiếu chi phí theo tháng
+a7-19 Khung giờ ăn|Sáng|Cao điểm trưa|Chiều|Cao điểm tối|Xem năng lực phục vụ
+a7-20 Lịch trong ngày|Giờ có quán mở;Giờ có tài xế;Giờ có hỗ trợ|Chọn khoảng thời gian giao nhau
+a7-21 Sẵn sàng mở rộng?|Chưa có mẫu đạt · Tiếp tục thử;Đã có · Kiểm tra quyền và Post ID|Theo dõi kết quả mở rộng
+a7-22 Lấy mã bài|Chọn quảng cáo|Mở bài viết|Kiểm tra mã|Đối chiếu đúng nội dung
+a7-23 Xem trước|Mở mẫu|Mở bài tương ứng|Kiểm tra Trang và mã
+a7-24 Dùng lại bài|Chọn danh tính|Bài viết có sẵn|Chọn đúng mã|Xem trước
+a7-25 Hai bên khi dùng chung nội dung|Chủ bài cấp quyền;Bên quảng cáo kiểm tra quyền|Soát phạm vi và thời hạn|Theo dõi hoặc thu hồi
+a7-26 Kiểm tra trước khi tăng|Kết quả đủ ổn định?|Chưa · Theo dõi;Rồi · So chi phí và năng lực nhận đơn
+a7-27 Sửa ngân sách|Kiểm tra cấp áp dụng|Mức cũ và mức mới|Rà lịch và tổng dự chi
+a7-28 Ngân sách ở đâu?|Cấp nhóm;Cấp chiến dịch|Chọn đúng nơi và ghi thay đổi
+a7-29 Ngân sách chiến dịch|Chọn chiến dịch|Đọc mức chung|Kiểm tra các nhóm chịu ảnh hưởng
+a7-30 Tìm khách mới|Định nghĩa khách mới|Kiểm tra nguồn sự kiện|Chọn mẫu và vùng|So đơn đầu đã giao
+a7-31 Tạo chiến dịch|Chọn mục tiêu|Kiểm tra thiết lập tự động|Rà đích chuyển đổi
+a7-32 Nhóm tiếp cận lại|Chuẩn bị tệp|Tạo nhóm|Kiểm tra loại trừ|Đặt thông điệp theo hành vi
+a7-33 Tạo tệp|Nguồn tương tác|Khoảng thời gian|Đặt tên và kiểm tra
+a7-34 Đối tượng|Nhóm cần tiếp cận;Nhóm cần loại trừ|Soát vùng phục vụ
+a7-35 Tạo quy tắc|Chọn đối tượng|Hành động|Điều kiện|Lịch và thông báo
+a7-36 Rà quy tắc|Phạm vi|Điều kiện chi phí|Hành động và thời gian
+a7-37 Ca kiểm tra sáng|Trạng thái|Chi tiêu|Kết quả|Việc cần làm
+a7-38 Bộ cột đánh giá|Chi phí;Khối lượng;Tần suất|Đánh giá theo kỳ
+a7-39 Một ý tưởng, hai đích|V07 · Video gốc|Kênh cá nhân · Giữ chân và theo dõi;App X · Đơn món đầu đã giao|Tách ngân sách và báo cáo
+a7-40 So CPA với trần|Mốc hòa vốn|CPA theo từng kỳ|Kiểm tra dư địa trước khi tăng
+a7-41 Lịch Tết mẫu|Hai tuần trước Tết|Tuần sát Tết|Trong Tết|Sau Tết
+a7-42 Ca nhận đơn|Giờ trưa;Giờ tối|Xác nhận quán và đội giao hoạt động
+a8-0 Các lớp bảo vệ|Tài khoản cá nhân|Danh mục doanh nghiệp|Trang và tài khoản quảng cáo|Quyền và thanh toán
+a8-1 Phạm vi cảnh báo|Mẫu quảng cáo|Kiểm tra tài khoản và Trang|Xem trạng thái tài sản liên quan
+a8-2 Phân quyền|Tài khoản cá nhân|Doanh nghiệp|Trang;Quảng cáo;Nguồn dữ liệu
+a8-3 Có bất thường?|Bảo vệ tài khoản và thanh toán|Kiểm tra người có quyền|Ghi nhận và liên hệ hỗ trợ
+a8-4 Lịch một ca|Đầu ca · Rà trạng thái|Trước giờ ăn · Xem khả năng giao|Sau cao điểm · Ghi số|Cuối ca · Đối soát
+a8-5 Nhận việc với quán|Tiếp nhận|Làm rõ đề bài|Thỏa thuận và quyền|Triển khai|Đo và bàn giao
+a8-7 Lịch dự án|Chuẩn bị|Tuần khởi động|Theo dõi từng tuần|Tổng kết
+a8-8 Hai nhóm việc|An toàn tài sản;Vận hành công việc|Dự án tốt nghiệp
+a8-9 Rà soát|Tài khoản cá nhân|Danh mục và quyền|Thanh toán và tài sản
+a8-10 Phiên đăng nhập|Xem thiết bị|Nhận ra · Rà thời gian;Không nhận ra · Bảo vệ tài khoản
+a8-11 Mẫu bị từ chối|Đọc lý do|Có lỗi · Sửa;Có căn cứ nhầm lẫn · Đề nghị xem lại|Theo dõi phản hồi
+a8-12 Chất lượng tài khoản|Chọn tài sản|Đọc cảnh báo|Xem lựa chọn xử lý
+a8-13 Yêu cầu xem xét|Xác định mẫu|Nêu lý do và bằng chứng|Gửi và lưu mã yêu cầu
+a8-14 Trạng thái tài sản|Chọn đúng tài sản|Đọc nguyên nhân|Làm theo bước được cung cấp
+a8-15 Mất quyền truy cập|Bảo vệ tài khoản|Rà quản trị viên hợp lệ|Khôi phục qua kênh chính thức
+a8-16 Đóng gói quy trình|Thư mục dự án|Viết quy trình|Điền mẫu|Kiểm tra bàn giao
+a8-17 Làm với quán bên ngoài|Chưa thỏa thuận · Tạm dừng;Đã ký · Rà tài sản quán|Quán giữ sở hữu|Giao quyền theo việc
+a8-18 Chia sẻ tài sản|Xác nhận đối tác|Chọn tài sản|Cấp quyền vừa đủ|Đặt mốc thu hồi
+a8-19 Ba nguồn báo cáo|Ads Manager;Đơn quán và App X;Nhật ký thay đổi|Báo cáo theo cùng kỳ
+a8-20 Xác định nơi có lỗi|Trạng thái mẫu|Trạng thái tài khoản|Đối chiếu cảnh báo
+a8-21 Dự án cuối khóa|Gom số ban đầu và kết quả|Tính chỉ số|Chọn mẫu thắng và thua|Viết tình huống|Lên kế hoạch tiếp
+a7d28-0 Bản đồ thuật ngữ|Tài sản và quyền|Chiến dịch và đối tượng|Nội dung và đích đến|Đo lường và vận hành
+a7d28-1 Tiền đi đâu?|Chi phí hiển thị|Lượt tương tác|Khách thực hiện hành động|Đơn và giá trị giữ lại
+a3d0b-0 Phân loại sự cố|Từng mẫu|Trang hoặc tài khoản quảng cáo|Tài sản và quyền truy cập|Ưu tiên sự cố ảnh hưởng tiền hoặc quyền
+a3d0b-1 Chọn đường xử lý|Còn đăng nhập được?|Không · Khôi phục chính thức;Có · Rà tài sản và chi tiêu|Xác định phạm vi
+a3d0b-2 Nơi kiểm tra|Tình trạng tài khoản;Quản lý quảng cáo;Thanh toán|Đối chiếu theo triệu chứng
+a3d0b-3 Màn hình trạng thái|Chọn tài sản|Đọc cảnh báo|Kiểm tra hành động được phép
+a3d0b-4 Yêu cầu xác minh|Kiểm tra đúng trang quản trị|Đọc yêu cầu|Theo dõi trong hệ thống
+a3d0b-5 Nghi ngờ mất tài khoản|Bảo vệ thanh toán|Khôi phục truy cập|Rà quyền và thiết bị|Lưu bằng chứng
+a3d0b-6 Tin nhắn đáng ngờ|Không mở liên kết|Tự mở trang quản trị chính thức|Kiểm tra thông báo và báo cáo
+a3d0b-7 Hạn chế quảng cáo|Xem tài sản bị ảnh hưởng|Rà lý do|Khắc phục hoặc yêu cầu xem xét
+a3d0b-8 Tài khoản cá nhân bị khóa|Khôi phục tài khoản;Kiểm tra quyền doanh nghiệp|Làm việc qua hỗ trợ chính thức
+a3d0b-9 Tài khoản mới|Kiểm tra thông tin|Bắt đầu theo ngân sách được duyệt|Đối soát trước khi tăng
+a3d0b-10 Thanh toán gặp lỗi|Kiểm tra số dư|Xem giao dịch thất bại|Rà phương thức thanh toán
+a3d0b-11 Thanh toán thất bại|Kiểm tra ngân hàng|Kiểm tra hạn mức và thông báo|Liên hệ hỗ trợ nếu còn lỗi
+a3d0b-12 Ba lớp bảo vệ|Giới hạn chi;Cảnh báo;Đối soát định kỳ
+a3d0b-13 Ngân sách mẫu|100.000 đ mỗi ngày|Ước tính kế hoạch tuần|So với tiền thực chi
+a3d0b-14 Mẫu bị từ chối|Đọc thông báo|Rà nội dung và trang đích|Sửa hoặc yêu cầu xem xét
+a3d0b-15 Đang xét duyệt|Kiểm tra thời gian và trạng thái|Chờ kết quả;Liên hệ hỗ trợ nếu có bất thường
+a3d0b-16 Phiếu xem xét|Chọn mẫu|Lý do và bằng chứng|Lưu phản hồi
+a3d0b-17 Đánh giá mẫu mới|Kiểm tra lỗi ngay|Tích lũy dữ liệu|So cùng mục tiêu
+a3d0b-18 Đang hoạt động nhưng chưa chi|Kiểm tra lịch;Kiểm tra tiền;Kiểm tra giới hạn tệp|Rà trạng thái từng cấp
+a3d0b-19 Học bị giới hạn|Ước lượng kết quả|Đọc chi phí thực|Xem lại cấu trúc
+a3d0b-20 Một mẫu chi phần lớn|So kết quả với mục tiêu|Đạt · Theo dõi;Chưa rõ · Thử riêng
+a3d0b-21 Nội dung mỏi|Tần suất tăng;CTR giảm|So chi phí|Thử biến thể
+a3d0b-22 Nhiều tin ít đơn|Đọc hội thoại|So phí và thời gian giao|Kiểm tra quy trình chốt
+a3d0b-23 Số liệu lệch|So kỳ báo cáo|Xem định nghĩa và nguồn|Kiểm tra trùng hoặc thiếu đơn
+a3d0b-24 Bình luận tiêu cực|Phản ánh thật · Xử lý;Spam · Kiểm duyệt|Không công khai dữ liệu khách
+a3d0b-25 Mã ưu đãi|Thử mã|Kiểm tra hạn và đối tượng|Theo dõi khi chạy|Dừng mẫu hết hạn
+a709a-0 Đọc các ngưỡng|Hook · Dừng xem;Hold · Xem tiếp|So với mẫu cùng loại
+a709a-1 Có CPA mục tiêu chưa?|Chưa · So tương đối;Có · So với ngưỡng kinh doanh
+a709a-2 Giá trị hội thoại|Tỷ lệ từ tin sang đơn;Giá trị giữ lại trên đơn|Ước tính giá trị một tin
+a709a-3 Kiểm soát chi|Mức ngày|Dự kiến cả kỳ|Đối soát số thực chi
+a709a-4 Lịch kiểm tra|06:00 · Xem|08:00–09:00 · Rà soát|21:00 · Ghi số|Cuối ngày · Tổng hợp

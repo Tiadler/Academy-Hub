@@ -1,0 +1,104 @@
+a4-0 Đến tuần sáng tạo|Nền tảng|Dựng chiến dịch|Thử đối tượng|Tuần 4 · Thử nội dung
+a4-2 Giá trị của một lượt hiển thị|Linh thấy video|Dừng lướt|Xem nội dung|Nhấp hoặc nhắn|Kiểm tra kết quả
+a4-3 Tín hiệu từ video|Hình ảnh;Lời nói;Chữ và bối cảnh|Hệ thống phân phối|Đo phản hồi thực
+a4-5 Từ ý tưởng đến mẫu|Concept · Câu chuyện|Angle · Góc kể|Format · Hình thức|Hook · Câu mở
+a4-6 Ba lớp mở đầu|Hình ảnh;Chữ trên hình;Âm thanh|Cùng truyền một ý trong 3 giây
+a4-7 Đa dạng nội dung|Chỉ đổi màu hoặc chữ · Ít khác biệt;Đổi vấn đề, góc kể và bằng chứng · Khác biệt rõ
+a4-8 Vùng an toàn của video dọc|Trên · Tránh thanh giao diện|Giữa · Giữ món và giá dễ nhìn;Bên phải · Chừa nút tương tác|Dưới · Tránh vùng chú thích
+a4-9 Kịch bản 30 giây|0–3s · Hook|3–8s · Bối cảnh|8–18s · Nội dung|18–24s · Bằng chứng|24–27s · Đề nghị|27–30s · Hành động
+a4-13 Kiểm tra thay đổi tự động|Có đổi nghĩa nội dung không?|Có · Tắt hoặc sửa;Không · So bản xem trước|Kiểm tra giá và lời hứa
+a4-18 Điểm rơi trong video|Hiển thị|Dừng lại|Xem tiếp|Nhấp hoặc nhắn|Kết quả
+a4-19 Tạo chỉ số|Gọi tên Hook rate|Chọn lượt phát 3 giây|Chia cho lượt hiển thị|Hiển thị dạng phần trăm
+a4-20 Khoanh vùng vấn đề|Hook yếu · Thử cảnh đầu;Giữ chân yếu · Sửa nhịp|Ít nhấp · Xem đề nghị;Ít đơn · Kiểm tra đích đến|Thay một biến
+a4-21 Một tuần sản xuất|Chốt đề bài|Viết kịch bản|Quay và dựng|Kiểm tra quyền sử dụng|Thử mẫu và ghi kết quả
+a4-22 Từ dữ liệu đến đề bài|Bình luận;Đánh giá;Kết quả cũ|Khách và vấn đề|Thông điệp và cảnh cần quay
+a4-23 Quay tại quán|Xin phép và chọn góc|Toàn cảnh;Cận món;Cảnh đóng gói|Kiểm tra thông tin riêng
+a4-24 Có thể quay lúc này không?|Xe đang chạy · Cất máy;Đã dừng an toàn · Kiểm tra bối cảnh|Có khách hoặc dữ liệu riêng · Đổi góc|Quay tư liệu được phép
+a4-25 Dựng clip dọc|Tạo dự án|Cắt|Phụ đề|Chữ|Âm thanh|Xuất và kiểm tra
+a4-26 Các vùng của trình dựng|Khung xem trước|Điều khiển phát|Timeline và lớp phủ|Thanh công cụ
+a4-27 Hai lớp kể chuyện|Trên · Hình món ăn và bối cảnh;Dưới · Người kể và lời thoại|Giữ tiếng liền qua cảnh cắt
+a4-28 Loại khoảng thừa|Trước · Clip thô 45 giây|Cắt đoạn ngập ngừng và lặp|Sau · Giữ các ý chính
+a4-29 Soát nội dung|Lời nói;Phụ đề|Hình ảnh;Thông điệp và đích đến
+a4-30 Chọn tư liệu|Đã có phép của quán · Dùng tư liệu đã duyệt;Chưa có · Tự quay bữa ăn của mình|Chọn đích phù hợp
+a4-31 Hai bố cục thử nghiệm|Mỗi nhóm một ý tưởng;Nhiều mẫu trong một nhóm|So mức kiểm soát tiền và khả năng so sánh
+a4-32 Mục đích lần thử|Đo độ thu hút · Lượt xem;Đo ý định · Nhấp hoặc nhắn;Đo đơn · Cần tín hiệu đã kiểm tra
+a4-33 Lên chiến dịch thử|Mở tài khoản|Chọn mục tiêu|Chiến dịch|Nhóm|Mẫu|Rà soát
+a4-34 Tạo chiến dịch|Mục tiêu thử nghiệm|Vị trí ghi nhận|Chọn thiết lập
+a4-35 Cấp chiến dịch|Đặt tên|Soát mục tiêu|Kiểm tra cấp đặt ngân sách
+a4-36 Cấp nhóm|Chọn đích;Chọn kết quả|Ngân sách và lịch|Tệp và vị trí hiển thị
+a4-37 Cấp quảng cáo|Danh tính|Tư liệu và chữ|Link và nút|Xem trước
+a4-38 Cấu trúc thử quán cơm tấm|Chiến dịch thử lượt truy cập|Nhóm và điều kiện chung|Video review;Trải nghiệm thật;Mẹo đặt món
+a4-40 Bảy ngày thử nội dung|Bắt đầu · Soát lỗi|Ghi chỉ số từng ngày|So các mẫu trên cùng kỳ|Chọn biến thử tiếp
+a4-41 Đọc mẫu sau khi chạy|Có lỗi · Kiểm tra ngay;Chưa đủ tín hiệu · Chờ và ghi số|So chi phí và chất lượng|Dừng, giữ hoặc thử biến thể
+a4-42 Phát triển mẫu thắng|Giữ ý chính đã có tín hiệu|Đổi cảnh đầu;Đổi góc kể;Đổi hình thức|Đo lại từng phiên bản
+a4-43 Cơm tấm trong 30 giây|0–3s · Mở|3–7s · Tự mua|7–12s · Nướng|12–17s · Mở hộp|17–22s · Ăn thử|22–26s · Giá và app|26–30s · CTA
+a4-45 Suất ăn 45k|0–3s · Giá|3–8s · Gắp món|8–14s · Nếm thử|14–20s · Vị trí|20–25s · Hỏi ý kiến
+a4-46 Ba quán trong 40 giây|0–6s · Mở và đếm|6–15s · Cơm gà|15–24s · Bún thịt nướng|24–33s · Cơm tấm|33–40s · Lưu và mở app
+a4-47 Quán khuya|0–8s · Ca đêm|8–16s · Cháo sườn|16–24s · Mì xào|24–31s · Lọc quán mở|31–35s · Hỏi người xem
+a4-48 Chuyến đi ngày mưa|0–10s · Hộp sữa và cơn mưa|10–18s · Trễ giờ|18–26s · Lời nhắc|26–36s · Cảm nghĩ|36–45s · Kết
+a4-49 Nhật ký chín giờ|0–3s · Câu hỏi|3–12s · Tóm ca|12–22s · Bảng số|22–32s · Bối cảnh|32–40s · Hẹn tập sau
+a4-50 Mẹo đặt món|0–3s · Sai lầm|3–10s · Lý do|10–17s · Mẹo 1|17–24s · Mẹo 2|24–30s · Đề nghị
+a4-51 Minh họa thao tác|0–2s · Hook|2–12s · Quay màn hình mẫu|12–17s · Món tới|17–20s · CTA
+a5-0 Đi từ quảng cáo đến đơn|Hiển thị|Dừng xem|Nhấp hoặc nhắn|Xác nhận nhu cầu|Đơn hoàn tất
+a5-1 Giá trị cảm nhận|Kết quả mong muốn;Khả năng đạt được|Đối chiếu với thời gian và công sức
+a5-2 Thiết kế đề nghị|Tăng lợi ích và bằng chứng;Giảm thời gian chờ và thao tác|Đánh giá giá trị cảm nhận
+a5-3 Bố cục trang đích|Đầu trang · Lợi ích|Món, giá và bằng chứng|Câu hỏi thường gặp|Nút đặt món
+a5-4 Đường dẫn phù hợp|Đã kiểm tra sự kiện app · Thử chiến dịch ứng dụng;Chưa có tín hiệu · Thử link và đối soát|Hộp thư chỉ khi có người trực
+a5-5 Chi phí thật|1.000.000 đ quảng cáo|200 tin nhắn|Đếm đơn hoàn tất|Chia chi phí cho số đơn
+a5-6 Phễu hội thoại|1.000.000 đ|200 tin nhắn|60 người nhận link|Đếm số đặt và giao thành công
+a5-7 Từ tin nhắn đến kết quả|Thấy quảng cáo|Nhấn gửi tin|Trò chuyện|Xác nhận đơn|Đối soát
+a5-8 Theo dõi app của bạn|Nhấp quảng cáo|Mở app hoặc cài mới|Xem món và xác nhận|Sổ đơn App X · Giao xong hoặc hủy
+a5-9 Hai vai trò khi hợp tác|Nhà sáng tạo · Quyền nội dung;Thương hiệu · Điều kiện và phạm vi|Soát quyền và thời hạn|Theo dõi chiến dịch
+a5-10 Chuẩn bị nhận khách|Quyền Trang và người trực|Đề nghị và lời chào|Bản nháp|Thử hội thoại|Ghi kết quả
+a5-11 Nhánh tin nhắn|Chiến dịch|Chọn đích trò chuyện|Mẫu và lời chào|Tự kiểm tra
+a5-12 Chọn kết quả|Đặt mục tiêu|Đường vào hội thoại|Kiểm tra vị trí ghi nhận
+a5-13 Phạm vi nhóm|Khu vực phục vụ|Lịch có người trực|Kiểm tra ngân sách và đích
+a5-16 Hội thoại Messenger|Mẫu quảng cáo|Lời chào|Câu hỏi của khách|Trả lời và xác nhận
+a5-17 Tư vấn từ tin nhắn|Khách hỏi|Làm rõ món, khu vực, thời gian|Đủ điều kiện · Gửi link;Chưa phù hợp · Báo rõ giới hạn|Đối soát đơn và phản hồi
+a5-18 Một ca trực|Tiếp nhận|Tư vấn|Cập nhật nhãn|Xác nhận giao|Hỏi phản hồi phù hợp
+a5-19 Trạng thái hội thoại|Mới hỏi|Đang tư vấn|Theo dõi kết quả
+a5-20 Cuối ca|Đếm thẻ từng trạng thái|Tính tỷ lệ chuyển bước|Xác định nơi khách rời đi
+a5-21 Tạo biểu mẫu|Mục tiêu|Nhóm và vị trí chuyển đổi|Tạo biểu mẫu|Gửi thử
+a5-23 Bốn màn hình|Giới thiệu|Câu hỏi|Xem lại|Hoàn tất
+a5-24 Hai bên phối hợp|Nhà sáng tạo · Duyệt bài;Thương hiệu · Chốt phạm vi|Trao quyền phù hợp|Kiểm tra danh tính|Đo và thu hồi quyền khi hết hạn
+a5-25 Phân công khi hợp tác|Thiết lập quan hệ một lần|Nhà sáng tạo chọn bài;Thương hiệu nhận quyền|Kiểm tra trước mỗi lần chạy
+a5-26 Danh tính quảng cáo|Trang Facebook;Instagram|Kiểm tra bên hiển thị và quyền dùng bài
+a5-27 Ba nguồn đối soát|Trình quản lý · Tiền và kết quả;Hộp thư · Hội thoại;App X · Đơn giao xong|So theo cùng mã và ngày
+a5-28 Chi phí một đơn cao|Ít nhấp · Xem lại nội dung|Ít người nhận mã · Xem hội thoại|Ít đơn · Kiểm tra giá, phí và thao tác
+a5-29 Tách hai đích|Video đời shipper|Kênh · Mời xem tập kế;App X · Mở trang quán|Đo theo dõi và đơn riêng
+a5-30 Kiểm tra giá combo|Giá 49.000 đ|Trừ phí và chi biến đổi|Xem phần còn lại cho quảng cáo
+a5-31 Trực hộp thư|Xác nhận nhu cầu|Gửi thông tin đã kiểm tra|Đợi xác nhận|Theo dõi sau giao
+a6-0 Đọc CPA|Chi phí hiển thị;Tỷ lệ nhấp;Tỷ lệ chuyển đổi|Chi phí mỗi kết quả
+a6-2 Từ CPM đến CPA|50.000 đ cho 1.000 hiển thị|Đếm lượt nhấp|Đếm kết quả|Tính chi phí mỗi kết quả
+a6-3 Tìm nhánh cần sửa|CPM cao · Phân phối;CTR thấp · Mẫu;CVR thấp · Đích đến
+a6-4 Cây lợi nhuận|Doanh thu giữ lại;Chi phí biến đổi;Chi quảng cáo|Kiểm tra phần đóng góp còn lại
+a6-5 Chuyển đổi nhiều bước|Nhấp|Cài hoặc mở app|Đặt món|Giao thành công
+a6-6 Rơi rụng theo bước|Hiển thị|Nhấp|Mở ứng dụng|Xác nhận đơn|Kiểm tra giao thành công
+a6-7 Vượt mức hòa vốn|Kiểm tra dữ liệu|Đọc CPM;Đọc CTR;Đọc CVR|Chọn một nguyên nhân để thử
+a6-9 Một đơn 60.000 đ|Giá bán|Tách chi phí cho đơn|Phần còn lại trước quảng cáo
+a6-14 Vòng đời sáu tháng|Đơn đầu|Các lần quay lại|Cộng phần đóng góp|So với chi phí có khách
+a6-16 Cửa sổ phân bổ|Thấy hoặc nhấp quảng cáo|Hành động sau đó|So thời gian với cửa sổ báo cáo
+a6-17 Đối chiếu nguồn số|Meta · Kết quả được quy gán;App X · Đơn đã giao|So định nghĩa, thời gian và đơn trùng
+a6-18 Ba nguồn theo dõi|Nền tảng quảng cáo;Phân tích hành vi;Hệ thống đơn hàng|Ghép theo chiến dịch và thời gian
+a6-20 Tham số theo dõi|Mẫu liên kết|Gắn giá trị theo quảng cáo|Thử đường dẫn|Đọc báo cáo
+a6-22 Quyền nhìn thấy dữ liệu|Người xem nhấp|Báo cáo kênh · Lượt nhấp;Hệ thống App X · Đơn và trạng thái|Đối soát nguồn bằng mã và liên kết
+a6-23 Thiết lập và vận hành|Chuẩn bị cột và chỉ số|Phân tích theo nhóm|Xuất dữ liệu|Dựng bảng theo dõi|Đọc hằng ngày
+a6-24 Các cấp báo cáo|Tài khoản|Chiến dịch|Nhóm|Mẫu
+a6-25 Tùy chỉnh cột|Tìm chỉ số|Chọn và sắp thứ tự|Lưu bộ cột
+a6-31 Giữ chân trong 30 giây|Bắt đầu|Qua 3 giây|Qua các mốc xem|Xem hết
+a6-32 Chỉ số tự tạo|Đặt tên|Chọn tử và mẫu|Chọn định dạng|Đối chiếu bằng tay
+a6-34 Phân rã số liệu|Kết quả chung|Theo tuổi;Theo khu vực;Theo vị trí|Đọc kích thước từng nhóm
+a6-35 Menu phân tích|Chọn cấp|Chọn tiêu chí|So các dòng
+a6-36 So sánh thời gian|Chọn kỳ hiện tại|Chọn kỳ đối chiếu|Kiểm tra ngày và múi giờ
+a6-37 Một chiến dịch, ba góc nhìn|Cùng mẫu quảng cáo|Ba cấu hình phân bổ|Đọc chênh lệch và kiểm tra đơn
+a6-38 Gắn đường dẫn|Chọn mẫu|Thêm tham số|Thử nhấp|Kiểm tra ghi nhận
+a6-39 Cài theo dõi|Chọn nguồn sự kiện|Rà tham số URL|Thử đường đi
+a6-40 Xuất báo cáo|Trình quản lý|Tệp CSV|Bảng dữ liệu|Chỉ số tổng hợp
+a6-41 Dữ liệu giữa các trang tính|Nguồn quảng cáo;Nguồn đơn|Chuẩn hóa ngày và mã|Tính chỉ số|Bảng điều khiển
+a6-42 Bảng điều khiển|Chi tiêu;Kết quả;Chi phí mỗi kết quả|Xu hướng và hành động
+a6-43 Cập nhật CSV|Xuất dữ liệu|So tên cột|Nối dòng mới|Loại trùng
+a6-45 Chia sẻ báo cáo|Google Sheets|Kiểm tra quyền xem|Báo cáo trực quan
+a6-46 Kiểm tra nhanh|Có phân phối không?|Chi đúng không?|Đơn có hiệu quả không?|Chọn đúng nhánh cần sửa
+a6-47 Hai lớp kết quả|Video quảng cáo|Kênh · Người xem;App · Khách đặt|Đối chiếu đơn hoàn tất
+a6-48 Cùng một khách mới|Ví dụ đối tác · Hoa hồng giới thiệu;Chủ App X · Phần đóng góp qua các đơn|Không cộng hai khoản làm doanh thu
+a6-49 Nối nguồn quảng cáo và đơn|Mã riêng;Liên kết theo dõi;Đơn trong hệ thống|Đối chiếu và loại trùng

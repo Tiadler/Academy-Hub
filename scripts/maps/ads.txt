@@ -1,0 +1,74 @@
+af890-0 Tỷ trọng học mẫu|30% lý thuyết;50% thực hành;20% tổng kết
+af890-1 Mười trụ cột|Marketing;Tài sản và quyền|Chiến dịch;Đối tượng;Nội dung|Phễu và đề nghị;Đọc số;Tối ưu;An toàn|Tư duy kinh doanh
+af890-2 Bốn chặng của tám tuần|01–02 · Nền tảng|03–04 · Tệp và nội dung|05–06 · Chuyển đổi và đo lường|07–08 · Tối ưu và vận hành
+af890-3 Một vòng học|Hiểu nguyên lý|Làm theo hướng dẫn|Áp dụng cho kênh và app|Đọc lỗi và tự kiểm tra|Ghi lại điều cần sửa
+af890-4 Tổ chức chiến dịch|Testing · Thử ý tưởng;Scaling · Mở rộng;Retargeting · Tiếp cận lại
+af890-5 Ba nhánh chẩn đoán CPA|Chi phí hiển thị · CPM;Tỷ lệ nhấp · CTR;Tỷ lệ chuyển đổi · CVR|Chi phí cho một kết quả
+af890-6 Kho tài liệu Ads|Tổng quan và tình huống|8 tuần thực hành|Phụ lục và từ điển
+a07fb-0 Hai vai trò trong cùng một ca|Bạn vừa chạy xe vừa sở hữu App X|Kênh cá nhân · Kể chuyện giao món, chở khách, giao đồ;App X · Giới thiệu đặt món và gửi hàng|Theo dõi người quay lại xem kênh;Đo khách mới có đơn món giao thành công
+afb52-0 Tự đánh giá năng lực|Mức 1 · Chưa tự làm được|Có hướng dẫn và bài tập|Mức 5 · Tự làm và giải thích
+a1-s1 Bảy trạm kinh doanh|Sản phẩm;Ưu đãi|Quảng cáo;Trang đích|Chốt đơn;Giao hàng|Khách quay lại
+a1-s2 Từ xem đến đặt lại|1.000 người thấy video|2% · 20 người nhấp|25% · 5 người đặt|60% · 3 người đặt lại
+a1-s3 Phễu marketing|TOF · 100.000 người|MOF · 10.000 người|BOF · 1.000 người|300 khách quen
+a1-s4 Tìm chân dung khách|Hỏi khách;Đọc đánh giá;Xem bình luận|Ghi nguyên văn|Nhóm nhu cầu|Viết chân dung và câu mở đầu
+a1-s5 Năm mức nhận thức|Chưa nhận ra|Biết vấn đề|Biết giải pháp|Biết sản phẩm|Sẵn sàng mua
+a1-0 Cấu trúc chiến dịch kênh cá nhân|Mục tiêu xem video|Nhóm quảng cáo theo tệp và lịch|Mẫu giao món;Mẫu chở khách;Mẫu giao kiện
+a1-1 Phạm vi ảnh hưởng|Mẫu quảng cáo bị từ chối|Kiểm tra nội dung và lịch sử|Tài khoản quảng cáo;Trang và tài sản liên quan|Xử lý đúng tài sản có cảnh báo
+a1-2 Tin báo vi phạm|Kiểm tra nguồn tin|Tin nhắn lạ · Không mở liên kết;Khu vực quản trị chính thức · Kiểm tra trạng thái|Xác minh trước khi xử lý
+a1-3 Tài sản của người học|Tài khoản cá nhân được bảo vệ|Danh mục doanh nghiệp|Trang kênh đời shipper;Trang và tài khoản quảng cáo App X;Nguồn dữ liệu được cấp quyền
+a1-4 Thiết lập hạ tầng|B1 · Bảo vệ tài khoản|B2 · Tạo danh mục|B3 · Liên kết Trang và Instagram|B4 · Kiểm tra tài khoản quảng cáo|B5 · Thanh toán|B6 · Phân quyền|B7 · Nghiên cứu mẫu
+a1-5 Hai lớp xác thực|Thông tin đăng nhập|Yêu cầu xác thực bổ sung|Đúng người · Xác nhận;Không phải bạn · Từ chối và rà soát
+a1-6 Đưa Trang vào danh mục|Ai sở hữu Trang?|Trang của bạn · Kiểm tra sở hữu;Trang của đối tác · Xin quyền phù hợp|Xác nhận tài sản và người được giao
+a1-7 Cài đặt doanh nghiệp|Chọn đúng doanh nghiệp|Người dùng;Tài khoản;Nguồn dữ liệu|Kiểm tra từng quyền được gán
+a1-8 Tạo tài khoản quảng cáo|Tên tài khoản|Múi giờ;Đơn vị tiền|Kiểm tra thông tin trước khi xác nhận
+a1-10 Ngưỡng thanh toán minh họa|Tích lũy chi tiêu|Chạm ngưỡng giả định 500.000 đ hoặc tới kỳ|Kiểm tra giao dịch và số dư
+a1-11 Yêu cầu xác minh|Thông báo xuất hiện ở đâu?|Nguồn lạ · Dừng lại;Trong trang quản trị · Đọc yêu cầu|Thực hiện qua kênh chính thức
+a1-12 Đọc một mẫu trong thư viện|Trạng thái và ngày chạy|Trang và định dạng;Câu mở đầu và lời hứa|Lời kêu gọi và đích đến
+a1-13 Chọn mẫu để phân tích|Quảng cáo chạy lâu hay có ý tưởng lạ?|Có · Ghi giả thuyết;Không · Xem mẫu khác|Thử lại bằng nội dung tự quay
+a2-0 Từ quảng cáo tới sự kiện web|Người xem bấm quảng cáo|Trang web tải|Khách thao tác|Pixel gửi sự kiện|Kiểm tra kết quả
+a2-1 Một lần mua, hai tín hiệu|Đơn hàng trên web|Trình duyệt · Pixel;Máy chủ · CAPI|Đối chiếu tên và mã sự kiện|Một lần mua
+a2-2 Kiểm tra trùng lặp|Hai nguồn báo cùng một giao dịch|Trùng tên và mã · Có thể ghép;Khác mã · Nguy cơ đếm hai lần|Đối soát với sổ đơn
+a2-3 Ba tầng quảng cáo|Chiến dịch · Muốn kết quả gì?|Nhóm · Ai xem, ở đâu, khi nào?|Mẫu giao món;Mẫu chở khách;Mẫu giao hàng
+a2-4 Chọn theo kết quả cần đạt|Người xem sẽ làm gì?|Nhớ thương hiệu;Truy cập;Tương tác|Để lại thông tin;Dùng ứng dụng;Mua hàng
+a2-5 Các yếu tố đấu giá|Giá thầu;Khả năng hành động;Chất lượng mẫu|Giá trị ước tính để so sánh
+a2-6 So sánh hai mẫu|A · Video đời shipper;B · Mẫu của quán|So khả năng hành động và chất lượng|Xem kết quả thay vì chỉ nhìn giá thầu
+a2-7 Biến động khi học|Bắt đầu phân phối|Chi phí dao động|Tích lũy thêm kết quả|Đánh giá mức ổn định
+a2-9 Khi nhóm bị giới hạn học|Chi phí có đạt mục tiêu?|Đạt · Tiếp tục quan sát;Chưa đạt · Kiểm tra lượng kết quả|Xem lại cách chia nhóm và ngân sách
+a2-10 Ai chia ngân sách?|ABO · Đặt mức cho từng nhóm;CBO · Đặt tổng ở chiến dịch|Đọc tiền thực chi của từng nhóm
+a2-12 Cây tên chiến dịch|ENG_TEST_VideoReview|Nhóm khán giả rộng|Tên video;Phiên bản hook;Mốc thử nghiệm
+a2-13 Chọn nhánh thực hành|Có trang web để thử không?|Có · Kiểm tra Pixel và CAPI;Chưa có · Thực hành bằng mô phỏng|Chuẩn bị video và đề bài|Soát bản nháp rồi theo dõi
+a2-14 Luồng kiểm tra sự kiện|Tạo nguồn dữ liệu|Gán đúng tài khoản|Cài trên web thử nghiệm|Gửi sự kiện thử|Đối chiếu kết quả
+a2-15 Chiến dịch xem video|Kiểm tra tài khoản|Chọn Tương tác|Đặt mục tiêu hiệu quả và lịch|Thêm mẫu|Soát B4 trước khi đăng
+a2-16 Màn hình chọn mục tiêu|Tạo chiến dịch|Tương tác|Chọn thiết lập phù hợp|Tiếp tục đến nhóm quảng cáo
+a2-17 Kiểm tra nhóm quảng cáo|Tên nhóm và mục tiêu hiệu quả|Ngân sách;Thời gian;Đối tượng|Vị trí phân phối và xem trước
+a2-19 Kiểm tra mẫu video|Danh tính Trang|Chọn video và lời mở đầu|Chữ và lời kêu gọi|Xem trước từng vị trí
+a2-20 Chuẩn bị chiến dịch tin nhắn|Lên danh sách quán|Soạn lời chào và câu trả lời|Chọn đích hội thoại|Gửi thử và soát nội dung
+a2-21 Hành trình trong hộp thư|Thấy quảng cáo|Chọn gửi tin|Nhận lời chào|Chọn câu hỏi|Nhân viên hỗ trợ|Ghi kết quả thực
+a2-24 Theo dõi sau khi đăng|0 giờ · Rà trạng thái|Giờ đầu · Tìm lỗi|24–48 giờ · Ghi số|72 giờ · Đánh giá sơ bộ
+a2-25 Đọc trạng thái phân phối|Cột phân phối hiển thị gì?|Đang xét · Theo dõi;Đang chạy · Xem chi;Bị từ chối · Đọc nguyên nhân|Ghi lại cách xử lý
+a2-26 Đọc đúng cấp|Chiến dịch|Nhóm quảng cáo|Quảng cáo|Kiểm tra bật tắt, trạng thái và số tiền
+a2-28 Mười lăm phút mỗi ngày|2 phút · Kiểm tra|5 phút · Ghi số|3 phút · Đọc bình luận|3 phút · Hộp thư|2 phút · Kết luận
+a2-29 Đủ dữ liệu để thay đổi?|Kiểm tra lỗi cấu hình ngay|Dữ liệu ít · Theo dõi;Đủ để so · Đọc chỉ số cùng kỳ|Ghi lý do cho từng thay đổi
+a2-30 Làm video tối thiểu|Chọn tư liệu của mình|Quay dọc 9:16 khi đã dừng xe|Cắt gọn và thêm chữ|Xem lại, che thông tin riêng
+a2-31 Đọc số cuộc trò chuyện|31 cuộc trò chuyện bắt đầu|Kiểm tra nội dung tin|Khách đủ nhu cầu|Đối chiếu đơn hoàn tất
+a3-0 Ví dụ tệp sở thích|Ẩm thực;Giao đồ ăn|Kiểm tra cách kết hợp trong cùng nhóm
+a3-1 Đầu vào cho phân phối|Vùng phục vụ;Giới hạn bắt buộc;Gợi ý tệp và video|Kiểm tra người thực sự nhận quảng cáo
+a3-2 Chọn nguồn đối tượng|Đã biết bạn chưa?|Đã biết · Tệp tương tác;Chưa biết · Rộng hoặc tương tự|Chọn thông điệp theo nhu cầu
+a3-3 Từ gần mua đến ít tín hiệu|Đã mua|Đã hỏi hoặc vào trang|Đã xem video|Chưa tương tác
+a3-6 Ba nhiệm vụ phân phối|Thử ý tưởng mới|Mở rộng mẫu có hiệu quả;Tiếp cận lại nhóm phù hợp
+a3-7 Hai cách tổ chức thử nghiệm|Chạy các nhánh song song;Chia thành các đợt|So thời gian, ngân sách và độ tin cậy
+a3-8 Chuẩn bị thử tệp|Tạo tệp nguồn|Kiểm tra sẵn sàng|Tạo nhóm tương tự nếu phù hợp|Lập bảng thử|Đọc kết quả
+a3-9 Từ video đến tệp|Khách xem Reels|Ghi nhận tương tác|Chọn mức xem và thời hạn|Tệp đủ điều kiện
+a3-10 Tạo đối tượng tùy chỉnh|Chọn nguồn dữ liệu|Chọn hành vi|Chọn khoảng thời gian|Đặt tên tệp
+a3-11 Tệp người xem|Chọn video|Ngưỡng xem|Thời gian giữ|Kiểm tra và lưu
+a3-12 Từ tệp nguồn đến tệp tương tự|Người đã xem sâu|Tìm đặc điểm chung|Nhóm người mới tương tự
+a3-13 Thử một biến|Một mục tiêu và mẫu cố định|Nhánh đối tượng A;Nhánh đối tượng B|So cùng chỉ số
+a3-14 Tạo thử nghiệm|Tạo|Tương tác|Thiết lập nhóm|Giữ nguyên mẫu
+a3-15 Chọn mục tiêu thử tệp|Tạo chiến dịch|Tương tác|Đặt tên và kiểm tra phạm vi
+a3-16 Hai cách chọn đối tượng|Gợi ý cho Advantage+;Tùy chọn thiết lập đối tượng|Rà lại giới hạn khu vực
+a3-17 Chọn cách thử|Thử thủ công;Thử nghiệm A/B|Kiểm tra trùng tệp và điều kiện so
+a3-18 Mức chồng lấn|Hai tệp tách biệt;Hai tệp có nhiều người chung|Đánh giá nguy cơ nhiễu
+a3-19 Tách số theo tuổi|Số chung của nhóm|Phân tích theo tuổi|So số người và chi phí từng nhóm
+a3-20 Đọc kết quả thử nghiệm|Kiểm tra thời gian và lượng hiển thị|Thiếu · Tiếp tục thu thập;Đủ · So chi phí và chất lượng|Ghi kết luận có giới hạn
+a3-21 Bản đồ tài khoản|Tài khoản kênh|Thử ý tưởng;Thử đối tượng|Nhóm quảng cáo|Các phiên bản video
+a3-23 Bố cục kế hoạch|Tổng ngân sách|Thử nghiệm;Mở rộng;Tiếp cận lại|Theo dõi tiền từng nhóm
