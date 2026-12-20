@@ -275,6 +275,7 @@ export function Videos({
   section,
 }: Props) {
   const [collection, set] = useState<Clip[]>([]);
+  const [readOnly, setReadOnly] = useState(true);
   const [loading, wait] = useState(true);
   const [error, fail] = useState("");
   const [adding, add] = useState(false);
@@ -282,7 +283,7 @@ export function Videos({
   const course = courses.find((c) => c.id === initial) ?? courses[0];
   const week = weeks(course).includes(Number(section)) ? section : "";
   const frame = useRef<HTMLDivElement>(null);
-  const admin = name === "tiendd";
+  const admin = name === "tiendd" && !readOnly;
   const seen = (c: Clip) => data["watched:" + c.id] === "1";
   const series = collection.filter((clip) => clip.course === course?.id);
   const position = series.findIndex((clip) => clip.id === active);
@@ -298,7 +299,10 @@ export function Videos({
     let alive = true;
     request("videos")
       .then((r) => {
-        if (alive) set(r.clips);
+        if (alive) {
+          set(r.clips);
+          setReadOnly(r.readOnly === true);
+        }
       })
       .catch((err) => {
         if (alive) fail(message(err));

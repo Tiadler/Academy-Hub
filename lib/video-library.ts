@@ -15,6 +15,40 @@ function save(clips: Clip[]) {
 const permissions = "Chỉ tiendd được quản lý kho video.";
 const configError =
   "Không thể truy cập kho video. Hãy kiểm tra cấu hình bảng và Storage trong Supabase.";
+
+// A server-managed Drive list can replace the mutable video library.
+// Preserve IDs and order so that watched flags stay attached to each lesson.
+function driveCatalog(raw: string, courseIds: string[]): Clip[] | null {
+  try {
+    const clips: unknown = JSON.parse(raw);
+    if (!Array.isArray(clips)) return null;
+    const ids = new Set<string>();
+    const result: Clip[] = [];
+    for (const entry of clips) {
+      const { id, title, week, course, source, created_at } = entry;
+      const media = typeof source === "string" && parseMedia(source);
+      if (
+        typeof id !== "string" ||
+        !/^[a-f0-9-]{36}$/.test(id) ||
+        ids.has(id) ||
+        typeof title !== "string" ||
+        !title.trim() ||
+        !courseIds.includes(course) ||
+        !Number.isInteger(week) ||
+        week < 0 ||
+        typeof created_at !== "string" ||
+        !media ||
+        media.kind !== "drive"
+      )
+        return null;
+      ids.add(id);
+      result.push({ id, title, week, course, source: media.url, created_at });
+    }
+    return result;
+  } catch {
+    return null;
+  }
+}
 export async function videoAction(
   db: SupabaseClient | null,
   name: string,
@@ -23,6 +57,18 @@ export async function videoAction(
   value: any,
   courses: { id: string; chapters: { week: number }[] }[],
 ) {
+  const raw = process.env.VIDEO_CATALOG_JSON;
+  if (raw !== undefined) {
+    if (action !== "videos")
+      return { error: "Danh sách video được quản lý qua VIDEO_CATALOG_JSON." };
+    const clips = driveCatalog(
+      raw,
+      courses.map((c) => c.id),
+    );
+    return clips
+      ? { clips, readOnly: true }
+      : { error: "Kiểm tra lại định dạng VIDEO_CATALOG_JSON trên máy chủ." };
+  }
   const table = () => db!.from("learning_videos");
   const storage = () => db!.storage.from(bucket);
   if (action === "videos") {
