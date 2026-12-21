@@ -1,0 +1,56 @@
+1
+00:00:00,000 --> 00:00:03,000
+Có rau là biết món chay chưa?
+
+2
+00:00:03,000 --> 00:00:05,400
+Mình làm App X.
+Khi tìm món chay,
+
+3
+00:00:05,400 --> 00:00:09,000
+mình đọc đúng cách quán ghi
+thành phần và nước dùng.
+
+4
+00:00:09,000 --> 00:00:12,800
+Ở món đầu, quán ghi rõ
+[cụm từ ngắn trên thực đơn].
+
+5
+00:00:12,800 --> 00:00:15,000
+Mình gạch dưới để bạn dễ thấy.
+
+6
+00:00:15,000 --> 00:00:17,500
+Tô thứ hai dùng nước gì nhỉ?
+
+7
+00:00:17,500 --> 00:00:21,000
+Chỉ nhìn rau bên trên
+thì mình chưa biết.
+
+8
+00:00:21,000 --> 00:00:24,900
+Nếu mô tả còn thiếu,
+mình hỏi quán trước khi chọn.
+
+9
+00:00:24,900 --> 00:00:27,000
+Nhìn hình thôi thì chưa đủ.
+
+10
+00:00:27,000 --> 00:00:29,600
+Cho mình hỏi nước dùng
+của món này nấu
+
+11
+00:00:29,600 --> 00:00:33,000
+từ nguyên liệu nào,
+có dùng nước hầm thịt không ạ?
+
+12
+00:00:33,000 --> 00:00:37,000
+Mở App X xem thực đơn
+phù hợp với bữa của bạn.
+

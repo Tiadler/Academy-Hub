@@ -1,0 +1,70 @@
+1
+00:00:00,000 --> 00:00:03,000
+Bữa trưa này hết bao nhiêu tiền?
+
+2
+00:00:03,000 --> 00:00:04,600
+Mình là chủ App X.
+
+3
+00:00:04,600 --> 00:00:09,000
+Mình sẽ thử đặt bữa trưa
+ở khu này như một khách mới.
+
+4
+00:00:09,000 --> 00:00:10,800
+Mình định ăn ở chỗ làm.
+
+5
+00:00:10,800 --> 00:00:15,000
+Đầu tiên phải xem app
+có đang để địa chỉ nhà không đã.
+
+6
+00:00:15,000 --> 00:00:17,500
+Hôm nay mình muốn ăn [tên món].
+
+7
+00:00:17,500 --> 00:00:21,000
+Đây là quán đang nhận đơn
+ở khu mình chọn.
+
+8
+00:00:21,000 --> 00:00:24,100
+Đây là tên món,
+đây là phần mình chọn.
+
+9
+00:00:24,100 --> 00:00:27,000
+Mình kiểm lại số lượng
+trước khi đặt.
+
+10
+00:00:27,000 --> 00:00:28,900
+Tên hai phần gần giống nhau.
+
+11
+00:00:28,900 --> 00:00:31,500
+Mình so lại tên đầy
+đủ xem trong giỏ
+
+12
+00:00:31,500 --> 00:00:34,000
+đã đúng [tên phần]
+mình định ăn chưa.
+
+13
+00:00:34,000 --> 00:00:37,700
+Một phần, giao tới đúng khu,
+tổng cộng [số tiền hiển thị].
+
+14
+00:00:37,700 --> 00:00:40,000
+Vậy mới biết bữa này
+hết bao nhiêu.
+
+15
+00:00:40,000 --> 00:00:44,000
+Mở App X xem trưa nay gần
+bạn có món gì nhé.
+

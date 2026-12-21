@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,000
+Mã này dùng cho đơn
+mình được chứ?
+
+2
+00:00:03,000 --> 00:00:06,000
+Mình là chủ App X.
+Khi đọc ưu đãi,
+
+3
+00:00:06,000 --> 00:00:09,000
+mình hay dùng ba
+tấm thẻ này để nhớ.
+
+4
+00:00:09,000 --> 00:00:10,900
+Ví dụ ghi dùng buổi trưa.
+
+5
+00:00:10,900 --> 00:00:15,000
+Mình mở từ sáng thì dù
+đúng ngày cũng phải xem lại giờ.
+
+6
+00:00:15,000 --> 00:00:17,900
+Tới lượt quán.
+Nếu ưu đãi chỉ áp dụng
+
+7
+00:00:17,900 --> 00:00:21,000
+ở quán A, chọn quán B
+có được không nhỉ?
+
+8
+00:00:21,000 --> 00:00:24,000
+Ví dụ này cần sáu
+mươi nghìn tiền món.
+
+9
+00:00:24,000 --> 00:00:28,000
+Món năm mươi lăm, phí năm nghìn.
+Cộng lại vừa đủ nhỉ?
+
+10
+00:00:28,000 --> 00:00:31,000
+Nhưng dòng điều kiện
+chỉ tính tiền món.
+
+11
+00:00:31,000 --> 00:00:34,000
+Vậy là giỏ ví dụ
+vẫn thiếu năm nghìn.
+
+12
+00:00:34,000 --> 00:00:37,300
+Còn thiếu năm nghìn,
+mình có gọi thêm món không?
+
+13
+00:00:37,300 --> 00:00:40,000
+Chỉ khi mình thực
+sự muốn ăn món đó.
+
+14
+00:00:40,000 --> 00:00:44,000
+Vậy nên mình đọc kỹ điều kiện
+của chính đơn đang chọn.
+
+15
+00:00:44,000 --> 00:00:47,000
+Chỉ tính phần giảm
+khi tổng đã cập nhật.
+
+16
+00:00:47,000 --> 00:00:51,000
+Mở App X kiểm tổng đơn
+của bạn trước khi đặt.
+

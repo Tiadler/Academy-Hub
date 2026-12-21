@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:03,000
+Biết tên quán mà tìm món mãi?
+
+2
+00:00:03,000 --> 00:00:06,100
+Mình là chủ App X.
+Mình thử tìm một món
+
+3
+00:00:06,100 --> 00:00:09,000
+từ tên quán,
+như lúc khách mới mở app.
+
+4
+00:00:09,000 --> 00:00:12,300
+Mình hay đọc tới chữ
+mì là định bấm luôn.
+
+5
+00:00:12,300 --> 00:00:15,000
+Khoan, hôm nay
+mình muốn ăn mì khô.
+
+6
+00:00:15,000 --> 00:00:18,800
+Mình đọc kỹ tên phần
+vì mì nước và mì khô
+
+7
+00:00:18,800 --> 00:00:21,000
+ở quán này nằm sát nhau.
+
+8
+00:00:21,000 --> 00:00:23,600
+Để mình so
+với tờ giấy mang theo.
+
+9
+00:00:23,600 --> 00:00:27,000
+Đúng tên món rồi,
+còn phải đúng cỡ phần nữa.
+
+10
+00:00:27,000 --> 00:00:31,000
+Vào App X thử tìm
+món quen của bạn nhé.
+

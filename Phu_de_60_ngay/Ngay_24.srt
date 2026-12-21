@@ -1,0 +1,66 @@
+1
+00:00:00,000 --> 00:00:03,000
+Quên áo ở chỗ bạn thì làm sao?
+
+2
+00:00:03,000 --> 00:00:04,900
+Bạn mình sắp ra khỏi nhà.
+
+3
+00:00:04,900 --> 00:00:08,000
+Còn mình phải tới chiều
+mới ghé lấy được.
+
+4
+00:00:08,000 --> 00:00:10,900
+Mình là chủ App X.
+Với chiếc áo này,
+
+5
+00:00:10,900 --> 00:00:14,000
+mình chọn dịch vụ
+giao hàng theo yêu cầu.
+
+6
+00:00:14,000 --> 00:00:16,100
+Mình nhờ bạn kiểm tra túi áo,
+
+7
+00:00:16,100 --> 00:00:20,000
+gói lại rồi cho mình biết
+lúc nào tiện giao cho tài xế.
+
+8
+00:00:20,000 --> 00:00:22,500
+Đầu xanh là chỗ áo đang nằm.
+
+9
+00:00:22,500 --> 00:00:26,000
+Đầu tím là chỗ
+mình sẽ có mặt để nhận.
+
+10
+00:00:26,000 --> 00:00:28,600
+Mình thống nhất giờ
+có người đưa áo,
+
+11
+00:00:28,600 --> 00:00:32,000
+người nhận và kiểm lại
+hai điểm trước khi gửi.
+
+12
+00:00:32,000 --> 00:00:36,100
+Trước khi đặt, mình đọc
+lại từ chỗ bạn tới chỗ mình.
+
+13
+00:00:36,100 --> 00:00:39,000
+Chỉ cần đảo hai đầu
+là phải sửa rồi.
+
+14
+00:00:39,000 --> 00:00:43,000
+Mở mục giao hàng trên App X
+để xem chuyến của bạn nhé.
+

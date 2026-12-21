@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:03,000
+Sáng chạy xe, chiều mình làm gì?
+
+2
+00:00:03,000 --> 00:00:05,500
+Lúc đi lấy cơm mình từng nghĩ,
+
+3
+00:00:05,500 --> 00:00:09,000
+ước gì biết quầy nhận đồ nằm
+ở phía nào.
+
+4
+00:00:09,000 --> 00:00:11,000
+Giả sử mình tới quán lần đầu.
+
+5
+00:00:11,000 --> 00:00:15,000
+Phía trước là chỗ khách ngồi ăn,
+quầy lấy đơn lại bên hông.
+
+6
+00:00:15,000 --> 00:00:19,700
+Về góc làm việc của chủ app,
+mình ghi câu hỏi đó để thử lại.
+
+7
+00:00:19,700 --> 00:00:22,000
+Đây mới là ý tưởng trên giấy.
+
+8
+00:00:22,000 --> 00:00:26,600
+Mình viết thử đúng một câu.
+Nhận đơn ở cửa hông,
+
+9
+00:00:26,600 --> 00:00:30,000
+ngay cạnh quầy nước.
+Bạn thử đọc xem.
+
+10
+00:00:30,000 --> 00:00:33,900
+Mình muốn nhờ người chưa ghé
+quán chỉ thử đường đi.
+
+11
+00:00:33,900 --> 00:00:37,000
+Chỗ nào họ ngập ngừng,
+mình đánh dấu lại.
+
+12
+00:00:37,000 --> 00:00:39,100
+Trước khi tính chuyện
+đưa vào app,
+
+13
+00:00:39,100 --> 00:00:43,000
+mình còn phải hỏi quán xem giờ
+đông khách có đổi quầy không.
+
+14
+00:00:43,000 --> 00:00:46,200
+Câu này mình sẽ đem
+thử ở cả hai phía.
+
+15
+00:00:46,200 --> 00:00:49,000
+Người đi lấy món
+và người đặt món.
+
+16
+00:00:49,000 --> 00:00:53,000
+Theo dõi để xem mình thử
+lại từ phía người dùng nhé.
+

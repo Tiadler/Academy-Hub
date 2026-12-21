@@ -4,6 +4,7 @@ import { marked } from "marked";
 import sanitize from "sanitize-html";
 import { createHash } from "node:crypto";
 import { prepareMaps, drawMaps } from "./maps.mjs";
+import { buildPlan } from "./plan.mjs";
 
 const config = JSON.parse(fs.readFileSync("courses.json", "utf8"));
 const sync = process.argv.includes("--sync");
@@ -159,4 +160,5 @@ for (const html of Object.values(bodies))
       throw Error("Missing chapter or anchor " + key);
   }
 fs.mkdirSync(".generated", { recursive: true });
+buildPlan();
 fs.writeFileSync(".generated/course.json", JSON.stringify({ index, bodies }));

@@ -310,6 +310,10 @@ input[type="checkbox"] {
   --tone: #9462c7;
   --wash: #f2eaff;
 }
+.tone-plan {
+  --tone: #cb652f;
+  --wash: #ffeddb;
+}
 .bottom {
   margin-top: auto;
   padding-top: 40px;
@@ -439,6 +443,18 @@ kbd {
 .card {
   padding: 22px 24px;
   transition: 0.2s;
+  min-width: 0;
+}
+@media (min-width: 850px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+@media (min-width: 741px) and (max-width: 849px) {
+  .cards .tone-plan {
+    grid-column: 1/-1;
+  }
 }
 .card:hover {
   transform: translateY(-3px);
@@ -453,9 +469,6 @@ kbd {
   border-radius: 14px;
   background: var(--wash);
   color: var(--tone);
-}
-.card b {
-  font-size: 13px;
 }
 .card p {
   font-size: 13px;

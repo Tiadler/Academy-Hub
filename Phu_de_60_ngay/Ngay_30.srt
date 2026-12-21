@@ -1,0 +1,56 @@
+1
+00:00:00,000 --> 00:00:03,000
+Bánh mì, xôi hay bún sáng nay?
+
+2
+00:00:03,000 --> 00:00:06,300
+Mình làm App X.
+Sáng nay mình mở thử vùng
+
+3
+00:00:06,300 --> 00:00:10,000
+này để xem thực tế
+còn chọn được những món nào.
+
+4
+00:00:10,000 --> 00:00:12,200
+Mình ghi lại đúng [giờ quay].
+
+5
+00:00:12,200 --> 00:00:15,000
+Món mình thấy đầu tiên
+là [tên món].
+
+6
+00:00:15,000 --> 00:00:18,800
+Mình chọn một món nước
+và một món khô để bạn dễ so.
+
+7
+00:00:18,800 --> 00:00:21,000
+Danh sách thay đổi theo giờ xem.
+
+8
+00:00:21,000 --> 00:00:23,500
+Hôm nay
+mình có thời gian ngồi ăn.
+
+9
+00:00:23,500 --> 00:00:27,000
+Nếu sắp vào ca,
+có khi mình lại chọn món khác.
+
+10
+00:00:27,000 --> 00:00:29,300
+Mình xem quán còn nhận không,
+
+11
+00:00:29,300 --> 00:00:33,000
+chọn phần vừa ăn
+rồi kiểm tổng cho khu này.
+
+12
+00:00:33,000 --> 00:00:37,000
+Mở App X xem sáng
+nay khu bạn có gì.
+

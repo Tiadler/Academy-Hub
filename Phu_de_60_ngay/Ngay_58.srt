@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:03,000
+Giữ lại một cảnh thôi,
+bạn chọn cảnh nào?
+
+2
+00:00:09,000 --> 00:00:12,000
+A làm mình muốn đoán
+trong cốp có gì.
+
+3
+00:00:12,000 --> 00:00:15,000
+B làm mình lo cái bánh
+sẽ bị nghiêng.
+
+4
+00:00:15,000 --> 00:00:17,300
+C thì mình tò mò mười phút nghỉ
+
+5
+00:00:17,300 --> 00:00:20,000
+của một tài xế trôi
+qua nhanh cỡ nào.
+
+6
+00:00:20,000 --> 00:00:22,700
+Mình muốn biết
+bạn thích hình nào nhất.
+
+7
+00:00:22,700 --> 00:00:27,000
+Còn số người xem ở lại mình sẽ
+ghi riêng cho từng nền tảng.
+
+8
+00:00:27,000 --> 00:00:30,400
+Mình sẽ đếm từng lựa chọn.
+Bữa nào quay loạt tiếp theo,
+
+9
+00:00:30,400 --> 00:00:33,000
+mình thử lại kiểu mở
+được chọn nhiều nhất.
+
+10
+00:00:33,000 --> 00:00:36,000
+Bạn chọn A, B hay C?
+

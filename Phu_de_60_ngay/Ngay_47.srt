@@ -1,0 +1,58 @@
+1
+00:00:00,000 --> 00:00:03,000
+Chừng này đủ cho bữa trưa không?
+
+2
+00:00:03,000 --> 00:00:06,200
+Mình là chủ App X.
+Hôm nay mình tự đặt mức
+
+3
+00:00:06,200 --> 00:00:10,000
+chi cho bữa trưa, rồi thử chọn
+một món trong khu này.
+
+4
+00:00:10,000 --> 00:00:13,200
+Mức mình đặt là [ngân sách].
+Trừ riêng tiền món,
+
+5
+00:00:13,200 --> 00:00:16,000
+mình còn [số tiền]
+để tính các khoản khác.
+
+6
+00:00:16,000 --> 00:00:17,500
+Còn đồ uống thì sao?
+
+7
+00:00:17,500 --> 00:00:22,000
+Mình rà lại cả món thêm để biết
+số mình vừa tính đã đủ chưa.
+
+8
+00:00:22,000 --> 00:00:26,300
+Giá món mới là bước đầu.
+Mình so mức dự tính với tổng
+
+9
+00:00:26,300 --> 00:00:30,000
+có cả phí, rồi mới quyết
+định giữ hay đổi món.
+
+10
+00:00:30,000 --> 00:00:33,000
+So với mức ban đầu,
+bữa này [kết quả thật].
+
+11
+00:00:33,000 --> 00:00:36,000
+Mình sẽ [giữ hoặc đổi món]
+vì [lý do ngắn].
+
+12
+00:00:36,000 --> 00:00:40,000
+Mở App X thử chọn
+bữa trưa vừa túi tiền bạn.
+

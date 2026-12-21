@@ -1,0 +1,57 @@
+1
+00:00:00,000 --> 00:00:03,000
+Hai người ăn,
+sao chỉ có một phần?
+
+2
+00:00:03,000 --> 00:00:06,600
+Mình là chủ App X.
+Đặt cho hai người thì mình nhìn
+
+3
+00:00:06,600 --> 00:00:09,000
+cả tên món lẫn
+số lượng từng dòng.
+
+4
+00:00:09,000 --> 00:00:11,100
+Thử tăng số lượng lên hai nhé.
+
+5
+00:00:11,100 --> 00:00:15,000
+Đủ hai hộp rồi, bạn ngồi cạnh
+mình vẫn chưa có cơm sườn.
+
+6
+00:00:15,000 --> 00:00:17,000
+Mình để lại một phần gà,
+
+7
+00:00:17,000 --> 00:00:21,000
+quay về thực đơn của quán
+rồi chọn thêm phần sườn.
+
+8
+00:00:21,000 --> 00:00:24,500
+Một người ăn cơm gà,
+một người ăn cơm sườn.
+
+9
+00:00:24,500 --> 00:00:27,000
+Mình kiểm lại
+trước khi xác nhận.
+
+10
+00:00:27,000 --> 00:00:29,200
+Hai dòng, mỗi dòng một phần.
+
+11
+00:00:29,200 --> 00:00:33,000
+Có gọi thêm gì thì kiểm luôn
+trước khi chốt tổng.
+
+12
+00:00:33,000 --> 00:00:37,000
+Mở App X chọn phần
+trưa cho hai người nhé.
+

@@ -1,0 +1,58 @@
+1
+00:00:00,000 --> 00:00:03,000
+Quán ngay đây,
+sao chưa đặt được?
+
+2
+00:00:03,000 --> 00:00:05,800
+Mình làm App X.
+Lần này mình kiểm tra
+
+3
+00:00:05,800 --> 00:00:09,000
+đúng thông báo ở quán
+trước khi đoán lý do.
+
+4
+00:00:09,000 --> 00:00:11,300
+Đứng ở đây nhìn thấy quán thật.
+
+5
+00:00:11,300 --> 00:00:15,000
+Nhưng bữa trưa này mình đặt cho
+người ở khu khác.
+
+6
+00:00:15,000 --> 00:00:17,800
+Mình kiểm khu nhận trước.
+Với địa điểm này,
+
+7
+00:00:17,800 --> 00:00:21,000
+ngay lúc mình quay,
+app đang ghi [thông báo thật].
+
+8
+00:00:21,000 --> 00:00:24,600
+Nếu quán đã dừng nhận,
+mình quay về danh sách
+
+9
+00:00:24,600 --> 00:00:28,000
+và xem còn quán bún
+nào mở trong khu vực.
+
+10
+00:00:28,000 --> 00:00:31,500
+Cùng một giờ, đây là hai kết quả
+mình vừa thấy.
+
+11
+00:00:31,500 --> 00:00:34,000
+Mai mở lại thì có thể khác rồi.
+
+12
+00:00:34,000 --> 00:00:38,000
+Mở App X xem quán nào
+đang nhận món gần bạn.
+

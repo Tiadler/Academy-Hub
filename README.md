@@ -10,6 +10,10 @@ Trên máy mới, chạy `npm ci`, sao chép `.env.example` thành `.env.local`,
 
 ## Cập nhật tài liệu
 
+Thư viện tham khảo tại `/#plan/trends` lấy từ `content/tiktok-trends.json`. Khi cập nhật thủ công, đối chiếu nguồn, sửa ngày `updated` và giữ nguyên `id` của các trend cũ để bảo toàn dấu lưu riêng của từng người. Mỗi trend liên kết đến một ngày của lịch qua `day`.
+
+Mục **Hướng dẫn 60 ngày** nằm tại `/#plan`. Lệnh `npm run dev` và `npm run build` đọc `KE_HOACH_60_NGAY_REELS_TIKTOK.md` cùng 60 tệp trong `Phu_de_60_ngay/`. Khi sửa nội dung, giữ đúng thứ tự ngày và chạy lại một trong hai lệnh. Nếu đổi kịch bản, cập nhật cả ba khối minh họa của ngày đó trong `app/plan-flow.tsx`. Tiến độ và sổ theo dõi dùng chung cơ chế lưu theo tài khoản của ứng dụng.
+
 1. Sửa Markdown trong thư mục nguồn bên cạnh study_hub. Không sửa bản sao trong content.
 2. Chạy `npm run sync-content` tại thư mục project. Lệnh đọc các tệp .md, bỏ qua thư mục bắt đầu bằng dấu gạch dưới hoặc dấu chấm, chép tài liệu sang content và cập nhật danh sách .files.json. Tệp đã xóa ở nguồn sẽ không xuất hiện trong app sau khi đồng bộ. Bản sao cũ còn trên đĩa để tránh mất dữ liệu, hãy kiểm tra trước khi đưa lên Git.
 3. Chạy `npm run build` để kiểm tra nội dung, liên kết, kiểu dữ liệu và build production. Đưa cả content và các tệp .files.json vào Git. Vercel chỉ cần bản sao này. Bản HTML đã xử lý trong .generated được tái tạo khi build và chỉ được phục vụ qua API sau khi đăng nhập.

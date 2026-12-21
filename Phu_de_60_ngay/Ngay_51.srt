@@ -1,0 +1,70 @@
+1
+00:00:00,000 --> 00:00:03,000
+Chuyến nào
+cần chuẩn bị lâu nhất?
+
+2
+00:00:03,000 --> 00:00:05,600
+Mình thử bấm giờ
+ba việc tại nhà.
+
+3
+00:00:05,600 --> 00:00:09,000
+Mỗi lần đều bắt đầu
+khi đồ còn nằm trên bàn.
+
+4
+00:00:09,000 --> 00:00:12,200
+Lượt một,
+mình tính từ lúc cầm chiếc mũ
+
+5
+00:00:12,200 --> 00:00:15,000
+tới khi kiểm xong
+quai và lớp lót.
+
+6
+00:00:15,000 --> 00:00:18,200
+Lượt hai, xếp cơm và nước.
+Mình chỉ dừng
+
+7
+00:00:18,200 --> 00:00:21,000
+khi hộp nằm phẳng,
+ly đã đứng riêng.
+
+8
+00:00:21,000 --> 00:00:24,300
+Còn lượt cuối,
+mình chuẩn bị một kiện gửi.
+
+9
+00:00:24,300 --> 00:00:28,000
+Lớp giấy chèn này cũng tính
+vào thời gian nhé.
+
+10
+00:00:28,000 --> 00:00:31,500
+Bạn đặt cược cho chiếc mũ,
+túi cơm hay kiện hàng?
+
+11
+00:00:31,500 --> 00:00:34,000
+Mình chỉ tính ba
+lần vừa thử thôi.
+
+12
+00:00:34,000 --> 00:00:37,400
+Lần này lâu nhất là
+[việc thực tế] với [thời gian].
+
+13
+00:00:37,400 --> 00:00:40,000
+Mình đã mất thêm một nhịp
+ở chỗ này.
+
+14
+00:00:40,000 --> 00:00:44,000
+Bạn muốn mình bấm giờ
+việc nào nữa?
+

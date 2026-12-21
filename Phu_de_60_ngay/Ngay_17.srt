@@ -1,0 +1,57 @@
+1
+00:00:00,000 --> 00:00:03,000
+Trứng này đã nằm trong giá chưa?
+
+2
+00:00:03,000 --> 00:00:06,600
+Mình là chủ App X.
+Khi ảnh có nhiều món ăn kèm,
+
+3
+00:00:06,600 --> 00:00:09,000
+mình tìm tên phần
+và mô tả trước.
+
+4
+00:00:09,000 --> 00:00:11,900
+Giả sử cả hai phần dùng
+chung hình này.
+
+5
+00:00:11,900 --> 00:00:15,000
+Chỉ ba chữ cuối thôi
+đã làm mình đổi ý.
+
+6
+00:00:15,000 --> 00:00:17,000
+Đây là nguyên văn quán ghi.
+
+7
+00:00:17,000 --> 00:00:21,000
+Bạn thử tìm xem có chỗ nào nói
+tới quả trứng không?
+
+8
+00:00:21,000 --> 00:00:23,800
+Nếu chưa thấy ghi rõ,
+mình hỏi lại quán.
+
+9
+00:00:23,800 --> 00:00:27,000
+Chỉ dựa vào ảnh thì dễ
+gọi thiếu hoặc gọi dư.
+
+10
+00:00:27,000 --> 00:00:30,100
+Còn phần mình tự gọi
+hôm nay là [tên phần].
+
+11
+00:00:30,100 --> 00:00:32,000
+Mở ra kiểm cùng mình nhé.
+
+12
+00:00:32,000 --> 00:00:36,000
+Mở App X đọc kỹ phần ăn
+bạn đang chọn nhé.
+

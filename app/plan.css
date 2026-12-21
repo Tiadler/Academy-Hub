@@ -1,0 +1,719 @@
+.plan {
+  container-type: inline-size;
+  --edge: 1px solid var(--line);
+  --shadow: 0 5px 16px #122f240a;
+  overflow-wrap: anywhere;
+}
+.plan h1 {
+  margin: 8px 0;
+}
+.plan h2 {
+  margin: 28px 0 12px;
+}
+.plan h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+.plan :is(a, button, input, summary):focus-visible,
+.shot-list > div:focus {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.plan-link,
+.plan-actions,
+.plan-nav,
+.plan-nav > div,
+.plan-nav > div a,
+.plan-meta,
+.plan-meta span,
+.plan-goal,
+.plan-eyebrow,
+.prep h3,
+.story-title,
+.plan-day,
+.script-tabs a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.plan-link {
+  color: var(--accent);
+  font-weight: 600;
+  width: fit-content;
+}
+.plan-box,
+.plan-day,
+.plan-hooks > div,
+.shot-list > div,
+.cut-list,
+.stage-tabs a {
+  background: var(--paper);
+  border: var(--edge);
+  border-radius: 16px;
+}
+.plan-box {
+  padding: 20px 22px;
+  margin-top: 16px;
+}
+.plan-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 32px 5%;
+  background:
+    radial-gradient(ellipse at top right, #2a7562, transparent 64%), #123f37;
+  border-radius: 22px;
+  color: white;
+}
+.plan-hero p {
+  max-width: 480px;
+  color: #deeee9;
+}
+.plan-hero h1 {
+  margin: 10px 0;
+}
+.plan-eyebrow {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 1.3px;
+  color: #bde8d8;
+}
+.plan-eyebrow svg {
+  color: #ffbc79;
+}
+.plan-actions {
+  margin-top: 22px;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.plan-actions .primary {
+  background: #fff;
+  color: #154838;
+  padding: 11px 16px;
+}
+.plan-actions .primary:hover {
+  background: #ffeddb;
+}
+.plan-actions .plan-link {
+  color: white;
+  font-size: 13px;
+}
+.plan-actions .plan-link:hover {
+  text-decoration: underline;
+}
+.plan-ring {
+  border-radius: 50%;
+  padding: 8px;
+  flex: none;
+  width: 150px;
+  aspect-ratio: 1;
+}
+.plan-ring > div {
+  height: 100%;
+  border-radius: 50%;
+  background: #184d42;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #d1e7de;
+  font-size: 12px;
+}
+.plan-ring b {
+  font-size: 32px;
+  line-height: 1.3;
+  color: white;
+}
+.plan-ring span {
+  font-size: 17px;
+  color: #b3d3c9;
+}
+.stage-tabs,
+.script-tabs,
+.plan-days,
+.plan-hooks,
+.plan-captions,
+.stage-notes,
+.log form,
+.story-flow {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.stage-tabs {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  margin: 20px 0 26px;
+}
+.stage-tabs a {
+  text-align: center;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 11px 2px;
+  border-radius: 12px;
+}
+.stage-tabs small {
+  font-weight: 400;
+  margin-bottom: 2px;
+}
+.stage-tabs [aria-current],
+.script-tabs [aria-current] {
+  background: #146550;
+  color: white;
+  border-color: #146550;
+  box-shadow: var(--shadow);
+}
+.stage-tabs [aria-current] small {
+  color: #c7e8dc;
+}
+.stage-notes {
+  margin: 14px 0 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+}
+.plan summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+}
+.plan details[open] > summary {
+  margin-bottom: 12px;
+}
+.stage-notes summary {
+  font-size: 13px;
+}
+.stage-notes details[open] {
+  flex-basis: 100%;
+}
+.stage-notes p {
+  max-width: 75ch;
+}
+.plan-day {
+  gap: 14px;
+  padding: 15px 18px;
+  transition: border-color 0.2s;
+}
+.plan-day:hover,
+.stage-tabs a:not([aria-current]):hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+.plan-day > span,
+.cut-list span {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  border-radius: 12px;
+  height: 56px;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px;
+}
+.plan-day small {
+  margin-bottom: 3px;
+}
+.plan-day strong {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  display: block;
+}
+.plan-day .end {
+  color: var(--muted);
+}
+.plan-day .plan-status,
+.plan-day .lucide-circle-check {
+  color: var(--accent);
+}
+.plan-day .plan-status {
+  margin: 4px 0 0;
+}
+.plan-next {
+  margin: 24px 0 0 auto;
+}
+.plan-nav,
+.story-title {
+  justify-content: space-between;
+}
+.plan-nav > div {
+  font-size: 13px;
+}
+.plan-nav > div a {
+  padding: 9px;
+  background: var(--paper);
+  border: var(--edge);
+  border-radius: 10px;
+}
+.plan-meta {
+  margin: 26px 0 12px;
+  gap: 14px;
+}
+.plan-meta,
+.plan-goal {
+  font-size: 13px;
+  color: var(--muted);
+}
+.plan-meta b {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--soft);
+  color: var(--accent);
+}
+.plan-meta svg {
+  width: 15px;
+}
+.script-tabs,
+.story-flow {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.script-tabs {
+  padding: 5px;
+  background: var(--paper);
+  border: var(--edge);
+  border-radius: 14px;
+  margin: 24px 0;
+}
+.script-tabs a {
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 12px 4px;
+}
+.plan-bottom {
+  margin-top: 24px;
+}
+.story-title {
+  margin: 24px 0 14px;
+  flex-wrap: wrap;
+}
+.story-title h2 {
+  margin: 0;
+}
+.story-flow {
+  gap: 34px;
+}
+.story-flow > div {
+  position: relative;
+  display: flex;
+}
+.story-flow > div > svg {
+  position: absolute;
+  top: calc(50% - 10px);
+  left: -27px;
+  color: var(--muted);
+}
+.story-flow button {
+  flex-direction: column;
+  width: 100%;
+  border-radius: 16px;
+  padding: 20px 10px;
+  gap: 4px;
+  justify-content: flex-start;
+  border: 1px solid transparent;
+}
+.story-flow button:hover {
+  color: inherit;
+  border-color: currentColor;
+}
+.story-flow button svg {
+  height: 28px;
+  width: 28px;
+  margin-bottom: 5px;
+}
+.story-flow small {
+  color: inherit;
+}
+.story-flow small span {
+  white-space: nowrap;
+}
+.story-flow small span::before {
+  content: "· ";
+}
+.story-flow strong {
+  font-size: 16px;
+  line-height: 1.35;
+}
+.film-tone-0 {
+  background: #dbf3e7;
+  color: #11614b;
+}
+.film-tone-1 {
+  background: #e5edff;
+  color: #3055a1;
+}
+.film-tone-2 {
+  background: #ffead7;
+  color: #974714;
+}
+.dark .film-tone-0 {
+  background: #1d463c;
+  color: #a5eccc;
+}
+.dark .film-tone-1 {
+  background: #243856;
+  color: #bacfff;
+}
+.dark .film-tone-2 {
+  background: #513528;
+  color: #ffcda0;
+}
+.prep h3,
+.plan-hooks small,
+.cut-list h3 {
+  color: var(--accent);
+}
+.prep div {
+  border-top: var(--edge);
+  margin-top: 14px;
+  padding-top: 14px;
+}
+.prep b {
+  margin-right: 10px;
+}
+.plan-hooks {
+  margin-bottom: 12px;
+}
+.plan-hooks > div {
+  padding: 15px 18px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.plan-hooks small {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.shot-list > div,
+.cut-list > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 18px;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+.shot-list > div > div:first-child {
+  min-width: 86px;
+  padding: 10px 6px;
+  border-radius: 12px;
+  font-size: 13px;
+  text-align: center;
+}
+.shot-list b {
+  display: block;
+}
+.shot-list > div > div + div > div {
+  display: flex;
+  gap: 10px;
+}
+.shot-list > div > div + div > div + div {
+  color: var(--accent);
+  font-weight: 500;
+  margin-top: 10px;
+}
+.shot-list svg {
+  margin-top: 3px;
+  width: 17px;
+}
+.cut-list span {
+  height: 46px;
+  background: var(--soft);
+  color: var(--accent);
+}
+.cut-list > div {
+  margin: 0;
+  padding: 21px;
+}
+.cut-list > div + div,
+.subs details,
+.tasks label + label {
+  border-top: var(--edge);
+}
+.cut-list strong {
+  background: #ffeab7;
+  color: #664619;
+  border-radius: 4px;
+}
+.subs button {
+  margin: 16px 0;
+}
+.subs details {
+  padding-top: 16px;
+}
+.subs details > div {
+  display: flex;
+  gap: 12px;
+  white-space: pre-line;
+  padding: 10px 0;
+  border-bottom: var(--edge);
+}
+.subs small {
+  min-width: 118px;
+}
+.plan-captions .plan-box {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.plan-captions p {
+  flex: 1;
+  color: inherit;
+  user-select: all;
+}
+.plan-captions button {
+  padding: 7px 11px;
+  margin-top: 15px;
+  background: var(--soft);
+  color: var(--accent);
+  font-size: 13px;
+}
+.tasks {
+  padding-block: 6px;
+}
+.tasks label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding: 13px 0;
+}
+.tasks input {
+  width: 19px;
+  height: 19px;
+  flex: none;
+  margin: 0;
+}
+.tasks label:has(:checked) {
+  color: var(--accent);
+}
+.log label {
+  font-size: 13px;
+  display: grid;
+  gap: 5px;
+}
+.log input {
+  width: 100%;
+  background: var(--bg);
+  border: var(--edge);
+  border-radius: 8px;
+  padding: 10px;
+  min-width: 0;
+}
+.log label:last-of-type,
+.log button {
+  grid-column: 1/-1;
+}
+.handbook {
+  line-height: 1.8;
+}
+.handbook summary {
+  font-size: 16px;
+}
+.handbook > div {
+  overflow: auto;
+}
+.handbook a {
+  text-decoration: underline;
+  color: var(--accent);
+}
+.handbook h3 {
+  margin-top: 26px;
+}
+.handbook p {
+  color: inherit;
+  margin: 10px 0;
+}
+.handbook li {
+  margin: 7px 0;
+}
+.handbook :is(ul, ol) {
+  padding-left: 22px;
+}
+.handbook table {
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.handbook :is(td, th) {
+  padding: 10px;
+  border: var(--edge);
+  min-width: 125px;
+  text-align: left;
+}
+.handbook th {
+  background: var(--soft);
+}
+@container (max-width:720px) {
+  .stage-tabs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .plan-days {
+    grid-template-columns: 1fr;
+  }
+  .plan-ring {
+    width: 120px;
+    padding: 6px;
+  }
+  .plan-ring > div {
+    font-size: 10px;
+  }
+  .plan-ring b {
+    font-size: 25px;
+  }
+  .plan-actions {
+    gap: 15px;
+  }
+  .story-flow strong {
+    font-size: 14px;
+  }
+}
+@container (max-width:560px) {
+  .plan h1 {
+    font-size: 25px;
+  }
+  .plan h2 {
+    font-size: 20px;
+  }
+  .plan-hero {
+    padding: 22px 18px;
+    display: block;
+  }
+  .plan-ring {
+    aspect-ratio: auto;
+    width: 100%;
+    background: none !important;
+    position: relative;
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    height: auto;
+  }
+  .plan-ring > div {
+    flex-direction: row;
+    gap: 6px;
+    justify-content: start;
+    line-height: 1.2;
+    font-size: 12px;
+    background: none;
+  }
+  .plan-ring b,
+  .plan-ring span {
+    font-size: 13px;
+    color: #ffcb98;
+  }
+  .plan-actions {
+    gap: 14px;
+    font-size: 13px;
+  }
+  .plan-actions a.primary {
+    padding: 10px 12px;
+  }
+  .stage-tabs a {
+    font-size: 12px;
+    padding: 8px 1px;
+  }
+  .plan-day {
+    padding: 13px;
+    gap: 12px;
+  }
+  .plan-day strong {
+    font-size: 14px;
+  }
+  .plan-day > span {
+    width: 40px;
+    height: 52px;
+  }
+  .plan-meta {
+    gap: 8px;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+  .script-tabs {
+    gap: 2px;
+    margin: 20px 0;
+  }
+  .script-tabs a {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    padding: 9px 1px;
+  }
+  .story-title {
+    gap: 3px;
+  }
+  .story-flow {
+    gap: 14px;
+  }
+  .story-flow button {
+    padding: 13px 3px;
+    border-radius: 12px;
+  }
+  .story-flow button svg {
+    width: 23px;
+    height: 23px;
+  }
+  .story-flow > div > svg {
+    width: 14px;
+    left: -14px;
+  }
+  .story-flow strong {
+    font-size: 13px;
+  }
+  .story-flow small {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  .story-flow small span {
+    display: block;
+  }
+  .story-flow small span::before {
+    content: none;
+  }
+  .plan-box,
+  .cut-list > div,
+  .shot-list > div {
+    padding: 15px;
+  }
+  .plan-hooks,
+  .plan-captions,
+  .log form {
+    grid-template-columns: 1fr;
+  }
+  .log input {
+    font-size: 16px;
+  }
+  .cut-list > div {
+    gap: 10px;
+  }
+  .cut-list span {
+    width: 34px;
+    height: 34px;
+  }
+  .shot-list > div {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .shot-list > div > div:first-child {
+    display: flex;
+    gap: 10px;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+  .tasks {
+    padding-block: 3px;
+  }
+  .plan-nav > div {
+    gap: 6px;
+    font-size: 12px;
+  }
+  .plan-nav > div a {
+    padding: 7px;
+  }
+  .handbook summary {
+    font-size: 14px;
+  }
+}

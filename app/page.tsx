@@ -2,6 +2,7 @@
 import { RoleExamples } from "./roles";
 import { VideoLink, placeImages } from "./screens";
 import { Videos } from "./videos";
+import { Plan, PlanCard } from "./plan";
 import "./media.css";
 import {
   useState,
@@ -60,6 +61,7 @@ type Course = {
   chapters: Doc[];
 };
 type Session = {
+  planTitles?: string[];
   lessons: Lesson[];
   name: string;
   local: boolean;
@@ -215,7 +217,14 @@ export default function Page() {
 const go = (path: string) => {
   location.hash = path;
 };
-function Workspace({ name, local, state, courses, lessons }: Session) {
+function Workspace({
+  name,
+  local,
+  state,
+  courses,
+  lessons,
+  planTitles = [],
+}: Session) {
   const [path, route] = useState("home"),
     [data, update] = useState(state),
     [mobile, menu] = useState(false),
@@ -286,6 +295,16 @@ function Workspace({ name, local, state, courses, lessons }: Session) {
   );
   const reader = view === "read" && doc;
   const dark = data.theme === "dark";
+  const dayQuery = plain(query.trim()).match(/^(?:ngay\s*)?(\d{1,2})$/);
+  const planMatches = query.trim()
+    ? planTitles
+        .map((name, i) => ({ name, n: i + 1 }))
+        .filter(({ name, n }) =>
+          dayQuery
+            ? n === Number(dayQuery[1])
+            : plain("Hướng dẫn 60 ngày " + name).includes(plain(query.trim())),
+        )
+    : [];
   const lessonMatches =
     courses.some((c) => c.id === "ads") && query.trim()
       ? lessons.filter((l) => plain(l.title).includes(plain(query.trim())))
@@ -303,9 +322,6 @@ function Workspace({ name, local, state, courses, lessons }: Session) {
         {courses.map((c, i) => {
           const weeks = c.chapters.filter((d) => d.week),
             total = weeks.length || c.chapters.length;
-          const count = (weeks.length ? weeks : c.chapters).filter(
-            complete,
-          ).length;
           return (
             <a
               className={"card tone" + (i % 2)}
@@ -323,18 +339,10 @@ function Workspace({ name, local, state, courses, lessons }: Session) {
               </div>
               <h3>{c.title}</h3>
               <p>{c.description}</p>
-              <div className="meter">
-                <div style={{ width: (count / total) * 100 + "%" }} />
-              </div>
-              <div className="row">
-                <small>
-                  {count}/{total} {weeks.length ? "tuần" : "bài"} hoàn thành
-                </small>
-                <b className="end">{Math.round((100 * count) / total)}%</b>
-              </div>
             </a>
           );
         })}
+        <PlanCard />
       </div>
     );
   }
@@ -415,6 +423,10 @@ function Workspace({ name, local, state, courses, lessons }: Session) {
             {c.title}
           </a>
         ))}
+        <a className={view === "plan" ? "active" : ""} href="#plan">
+          <i className="dot tone-plan" />
+          Hướng dẫn 60 ngày
+        </a>
         <div className="bottom">
           <a href="#settings">
             <Settings />
@@ -526,6 +538,14 @@ function Workspace({ name, local, state, courses, lessons }: Session) {
                 ))}
               </div>
             </>
+          ) : view === "plan" ? (
+            <Plan
+              id={id}
+              section={anchor}
+              data={data}
+              put={put}
+              request={api}
+            />
           ) : view === "videos" ? (
             <Videos
               key={path}
@@ -709,7 +729,19 @@ function Workspace({ name, local, state, courses, lessons }: Session) {
                 {l.title}
               </a>
             ))}
-            {matches.length || lessonMatches.length ? (
+            {planMatches.map(({ n, name }) => (
+              <a
+                href={"#plan/" + n}
+                key={"plan" + n}
+                onClick={() => modal(false)}
+              >
+                <small>
+                  Hướng dẫn 60 ngày · Ngày {String(n).padStart(2, "0")}
+                </small>
+                {name}
+              </a>
+            ))}
+            {matches.length || lessonMatches.length || planMatches.length ? (
               matches.map((t) => (
                 <a
                   key={t.d.key + t.anchor}

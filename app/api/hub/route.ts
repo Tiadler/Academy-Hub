@@ -4,6 +4,7 @@ import { createClient } from "@supabase/supabase-js";
 import { randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
 import fs from "node:fs";
 import content from "../../../.generated/course.json";
+import plan from "../../../.generated/plan.json";
 import { lessons } from "../../ads-lessons";
 import { videoAction } from "../../../lib/video-library";
 
@@ -129,6 +130,7 @@ export async function POST(req: Request) {
       return respond({ ok: true });
     }
     if (!names.includes(name)) return denied();
+    if (action === "plan") return respond(plan);
     if (
       typeof action === "string" &&
       (action === "videos" || action.startsWith("video-"))
@@ -206,7 +208,14 @@ export async function POST(req: Request) {
           for (const row of data) state[row.item] = row.value;
           if (data.length < 500) break;
         }
-      return respond({ name, state, courses: content.index, local, lessons });
+      return respond({
+        name,
+        state,
+        courses: content.index,
+        local,
+        lessons,
+        planTitles: plan.days.map((d) => d.title),
+      });
     }
     if (
       action === "put" &&

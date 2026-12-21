@@ -1,0 +1,90 @@
+1
+00:00:00,000 --> 00:00:03,000
+Ngày đầu tiên
+mình mở chiếc cốp này.
+
+2
+00:00:03,000 --> 00:00:06,100
+Hôm đó mình hỏi bạn đoán
+mình làm mấy nghề.
+
+3
+00:00:06,100 --> 00:00:09,000
+Trong cốp còn thiếu
+một thứ chưa kể hết.
+
+4
+00:00:09,000 --> 00:00:12,600
+Chiếc mũ để đón khách,
+túi giữ nhiệt để giao cơm,
+
+5
+00:00:12,600 --> 00:00:16,000
+còn hộp này gợi mình nhớ
+mấy chuyến giao hàng.
+
+6
+00:00:16,000 --> 00:00:18,300
+Thứ còn lại nằm
+trong điện thoại.
+
+7
+00:00:18,300 --> 00:00:22,000
+Mình cũng là người làm App X
+để đặt món và gửi đồ.
+
+8
+00:00:22,000 --> 00:00:24,700
+Đi giao,
+mình từng đứng trước một quán
+
+9
+00:00:24,700 --> 00:00:29,000
+mà loay hoay tìm cửa lấy đồ.
+Về nhà, mình ghi ngay vào sổ.
+
+10
+00:00:29,000 --> 00:00:32,100
+Tới lượt mình đặt cơm,
+mình lại muốn biết quán
+
+11
+00:00:32,100 --> 00:00:36,000
+còn bán không, phần ăn gồm gì,
+và cả bữa hết bao nhiêu.
+
+12
+00:00:36,000 --> 00:00:40,100
+Đây là đơn minh họa.
+Mình chọn quán còn nhận đơn,
+
+13
+00:00:40,100 --> 00:00:43,000
+xem đúng phần ăn
+và kiểm tổng tiền.
+
+14
+00:00:43,000 --> 00:00:45,700
+Một phần [tên món],
+giao ở [khu vực].
+
+15
+00:00:45,700 --> 00:00:49,000
+Tổng ngay lúc
+mình xem là [số tiền thực tế].
+
+16
+00:00:49,000 --> 00:00:51,800
+Ngày đầu mình mở cốp
+để đi giao cơm.
+
+17
+00:00:51,800 --> 00:00:55,000
+Hôm nay hết ca,
+tới lượt mình ngồi xuống ăn.
+
+18
+00:00:55,000 --> 00:01:00,000
+Nếu bạn đang chọn bữa trưa,
+mở App X xem quán gần mình nhé.
+

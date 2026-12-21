@@ -1,0 +1,62 @@
+1
+00:00:00,000 --> 00:00:03,000
+Giá một phần,
+cả đơn hết bao nhiêu?
+
+2
+00:00:03,000 --> 00:00:04,500
+Mình là chủ App X.
+
+3
+00:00:04,500 --> 00:00:09,000
+Hôm nay mình thử đặt hai suất
+cơm giống nhau cho bữa trưa.
+
+4
+00:00:09,000 --> 00:00:12,800
+Nếu gọi hai phần,
+mình lấy giá một phần nhân hai.
+
+5
+00:00:12,800 --> 00:00:16,000
+Đối chiếu với tiền
+món ngay trên giỏ này.
+
+6
+00:00:16,000 --> 00:00:17,400
+Khoan nhìn đáp án.
+
+7
+00:00:17,400 --> 00:00:22,000
+Giờ bạn thử tính xem còn khoản
+nào làm con số này thay đổi?
+
+8
+00:00:22,000 --> 00:00:23,800
+Mình đọc thêm phí giao,
+
+9
+00:00:23,800 --> 00:00:26,500
+các khoản khác
+và phần giảm nếu có.
+
+10
+00:00:26,500 --> 00:00:29,000
+Cuối cùng mới nhìn
+tổng phải trả.
+
+11
+00:00:29,000 --> 00:00:32,500
+Mình tính ra [số tiền].
+Còn đây là tổng trên app.
+
+12
+00:00:32,500 --> 00:00:36,000
+Nếu lệch, mình kiểm lại
+món thêm và số phần trước.
+
+13
+00:00:36,000 --> 00:00:40,000
+Vào App X chọn món
+rồi kiểm tổng trước khi đặt nhé.
+

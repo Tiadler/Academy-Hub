@@ -1,0 +1,56 @@
+1
+00:00:00,000 --> 00:00:03,000
+Đang đi từ A tới B, xuất hiện C.
+
+2
+00:00:03,000 --> 00:00:05,100
+Khách muốn ghé thêm một chỗ.
+
+3
+00:00:05,100 --> 00:00:09,000
+Trước tiên, mình cần hiểu khách
+định ghé vào lúc nào.
+
+4
+00:00:09,000 --> 00:00:11,900
+Khách muốn ghé
+lấy đồ trước khi về,
+
+5
+00:00:11,900 --> 00:00:15,000
+hay về nhà
+trước rồi mới đi lấy đồ?
+
+6
+00:00:15,000 --> 00:00:18,800
+Mình ghé C trước rồi mới tới B,
+đúng không ạ?
+
+7
+00:00:18,800 --> 00:00:21,000
+Để mình kiểm tra chuyến nhé.
+
+8
+00:00:21,000 --> 00:00:24,600
+Mình dừng ở nơi phù hợp,
+kiểm tra cách thay đổi
+
+9
+00:00:24,600 --> 00:00:27,000
+và thống nhất trước khi đi tiếp.
+
+10
+00:00:27,000 --> 00:00:30,400
+Nếu chưa đổi được theo
+hướng dẫn, mình báo khách trước.
+
+11
+00:00:30,400 --> 00:00:33,000
+Không tự hứa về thời gian
+hay tiền chuyến.
+
+12
+00:00:33,000 --> 00:00:37,000
+Nếu có nhiều điểm ghé,
+bạn thường báo khi nào?
+

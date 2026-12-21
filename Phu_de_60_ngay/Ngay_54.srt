@@ -1,0 +1,66 @@
+1
+00:00:00,000 --> 00:00:03,000
+Lần đầu ghé đây nên thử món gì?
+
+2
+00:00:03,000 --> 00:00:05,600
+Mình là chủ App X.
+Hôm nay mình ghé
+
+3
+00:00:05,600 --> 00:00:09,000
+một quán trong khu,
+chọn một phần để tự ăn thử.
+
+4
+00:00:09,000 --> 00:00:12,300
+Mình đang phân vân
+giữa [món A] với [món B].
+
+5
+00:00:12,300 --> 00:00:15,000
+Hôm nay mình muốn ăn
+[khẩu vị thật].
+
+6
+00:00:15,000 --> 00:00:16,700
+Mình chọn [tên phần].
+
+7
+00:00:16,700 --> 00:00:21,000
+Để mình gắp một miếng
+cho bạn nhìn bên trong nhé.
+
+8
+00:00:21,000 --> 00:00:23,600
+Điểm mình nhớ
+nhất là [chi tiết thật].
+
+9
+00:00:23,600 --> 00:00:27,000
+Nếu bạn thích [khẩu vị],
+đây là phần đáng xem thử.
+
+10
+00:00:27,000 --> 00:00:31,500
+Về App X, mình mở đúng quán,
+đối chiếu với tên phần vừa ăn.
+
+11
+00:00:31,500 --> 00:00:34,000
+Đây là dòng mình sẽ tìm lần sau.
+
+12
+00:00:34,000 --> 00:00:35,900
+Bạn nhớ kiểm phần ăn kèm
+
+13
+00:00:35,900 --> 00:00:39,000
+vì hai phần trên menu
+có thể khác nhau.
+
+14
+00:00:39,000 --> 00:00:43,000
+Mở App X xem thực đơn
+của quán nhé.
+
